@@ -10,6 +10,7 @@
 * Auth
   * Passer par Sydent (IdentityServer) pour obtenir le HomeServer de l'utilisateur, voir ce qui est simplifiable
 * Pièces jointe et antivirus
+* Tests qui marchent et en CI
 
 ### Modifications
 * Config
