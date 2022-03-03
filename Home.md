@@ -9,8 +9,14 @@
 * Tests qui marchent et en CI
 
 ### Modifications
-* Theme
-  * [Element config](https://github.com/vector-im/element-web/blob/develop/docs/config.md)
-  * FIXME: J'ai pas pu ajouter un thème, 'light' est défini en dur dans le code, ce qui empêche le setting de nouveaux tests
-* Config
-  * Auth
+[Element Theming](https://github.com/vector-im/element-web/blob/develop/docs/theming.md)
+[Element config](https://github.com/vector-im/element-web/blob/develop/docs/config.md)
+* Theme et UI
+  * Config: brand & branding
+  * Config: default_theme
+  * FIXME: J'ai pas pu ajouter un thème, 'light' est défini en dur dans le code, ce qui empêche le setting de nouveaux themes normalement
+  * Config: embeddedPages ?
+  * Config: disable_custom_urls
+* Auth
+  * Config: default_server_config définition du HS et IS de base
+  * 
