@@ -36,7 +36,7 @@ where :
 yarn install
 ``` 
 3. Commit your changes with the message "Bump to 4.0.0_1.11.5"
-4. Create a new tag from develop and push it to the repo (add the prefix `tchap-`)
+4. Create a new tag from `develop_tchap` and push it to the repo (add the prefix `tchap-`)
 ```
 git tag tchap-4.0.0_1.11.5
 git push origin tchap-4.0.0_1.11.5
