@@ -43,3 +43,17 @@ git push origin tchap-4.0.0_1.11.5
 ```
 
 CI should create the release : https://github.com/tchapgouv/tchap-web-v4/releases/tag/tchap-4.0.0_1.11.5 with all assets
+
+### Create patch
+Create a patch of matrix-react-sdk for a new feature :
+patch-package --patch-dir patches/myfeature --include path/to/react-sdk/files/modified matrix-react-sdk
+(the --include arg is so that only your modification is included in your patch. By default, patch-package throws all modifications into the same file, which is harder to keep track.)
+
+This creates the file : patches/myfeature/matrix-react-sdk+3.53.0.patch (or whatever version number you are patching)
+
+Then, the postinstall script will apply each patch separately, you don't need to do anything.
+It will run: patch-package --patch-dir patches/myfeature
+
+Edit : if you are a human, you can view patch files in Vscode with this extension for example :
+Diff Viewer
+VS Marketplace Link: https://marketplace.visualstudio.com/items?itemName=caponetto.vscode-diff-viewer
