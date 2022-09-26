@@ -14,3 +14,9 @@ Le nouveau Tchap Web peut obtenir des clés Tchap (à l'aide de la vérification
 Par contre il y a parfois des problèmes pour obtenir les clés d'une session sur iPhone.
 Lorsque qu'on démarre une nouvelle session sur Android, iPhone ou web, et qu'on veut obtenir les clés du nouveau Tchap Web, cela ne fonctionne pas.
 
+### Inviter des utilisateurs externes dans un salon
+Cela ne fonctionne pas actuellement.
+
+### Pas de différence d'affichage entre tes salons privés et les forums publics
+Précédemment ils avaient des icônes différentes. Pour le moment il n'y a plus cette différentiation.
+La mention "ouvert aux externes" pour les salons privés ouverts aux externes est aussi absente pour le moment.
