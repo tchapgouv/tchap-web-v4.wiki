@@ -14,7 +14,7 @@ Les utilisateurs externes, qui n'ont pas accès à certaines fonctionnalités, v
 Dans le futur, nous allons enlever les boutons correspondants aux fonctionnalités auxquelles ils n'ont pas accès, ce qui rendra l'interface plus compréhensible.
 
 ### Décrypter ses messages
-Lorsque vous avez des messages encryptés dont vous ne pouvez pas voir le contenu, vous pouvez obtenir les clés Tchap de vos autres sessions existantes, sur Android ou iPhone. Il peut y avoir des dysfonctionnement avec les iPhone : Tchap Web n'arrive pas à obtenir les clés.
+Lorsque vous avez des messages encryptés sur Tchap Web dont vous ne pouvez pas voir le contenu, vous pouvez obtenir les clés Tchap de vos autres sessions existantes, sur Android ou iPhone. Il peut y avoir des dysfonctionnement avec les iPhone : Tchap Web n'arrive pas à obtenir les clés.
 
 Inversement, si vous avez des message encryptés sur mobile et que vous voulez les récupérer de Tchap Web, celà ne marche actuellement pas. Tchap Web n'affiche pas le dialogue pour initier l'échange en vérifiant des emojis.
 
