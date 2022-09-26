@@ -6,15 +6,16 @@ Nous sommes encore en train de développer Tchap Web v4, et nous le déployons p
 Dernière version : 26 sep 2022
 
 ### Pas de création de compte
-Pour le moment, il n'y a pas de page pour créer un compte sur le nouveau Tchap Web.
-Vous pouvez utiliser l'application Android ou iPhone.
+Pour le moment, il n'y a pas de page pour créer un compte sur le nouveau Tchap Web. Vous pouvez utiliser l'application Android ou iPhone pour créer un compte.
 
 ### Utilisateurs externes
 Les utilisateurs externes, qui n'ont pas accès à certaines fonctionnalités, vont voir beaucoup de fonctionnalités qui ne marchent pas, et c'est normal. Ils verront des messages d'erreur leur disant qu'ils n'ont pas le droit d'exécuter certaines actions.
+
 Dans le futur, nous allons enlever les boutons correspondants aux fonctionnalités auxquelles ils n'ont pas accès, ce qui rendra l'interface plus compréhensible.
 
 ### Décrypter ses messages
 Lorsque vous avez des messages encryptés dont vous ne pouvez pas voir le contenu, vous pouvez obtenir les clés Tchap de vos autres sessions existantes, sur Android ou iPhone. Il peut y avoir des dysfonctionnement avec les iPhone : Tchap Web n'arrive pas à obtenir les clés.
+
 Inversement, si vous avez des message encryptés sur mobile et que vous voulez les récupérer de Tchap Web, celà ne marche actuellement pas. Tchap Web n'affiche pas le dialogue pour initier l'échange en vérifiant des emojis.
 
 
@@ -23,6 +24,7 @@ Cela ne fonctionne pas actuellement.
 
 ### Pas de différence d'affichage entre tes salons privés et les forums publics
 Précédemment ils avaient des icônes différentes. Pour le moment il n'y a plus cette différentiation.
+
 La mention "ouvert aux externes" pour les salons privés ouverts aux externes est aussi absente pour le moment.
 
 ### Pas de partage de salon par lien 
@@ -30,8 +32,10 @@ Le partage de salon privé depuis un lien n'est pas activable pour le moment. Le
 
 ### Liste rouge
 Le bouton pour mettre ou enlever son compte sur la liste rouge est pour le moment absent. 
+
 Les comptes qui sont déja en liste rouge restent cependant bien cachés des recherches.
 
 ### Annuaire des forums publics
 Si vous ne trouvez pas le forum public que vous cherchez, c'est peut être qui est sur un autre serveur. Lorsqu'on recherche un forum public existant, il faut sélectionner le serveur sur lequel on veut chercher. C'est une action supplémentaire, qui est temporaire, nous allons revenir à la normale ensuite.
+
 ![Screen Shot 2022-09-26 at 11 34 52](https://user-images.githubusercontent.com/911434/192244409-7cd63df4-58ed-4ac9-947e-ca0022ccde75.png)
