@@ -20,8 +20,9 @@ Dans le futur, nous allons enlever les boutons correspondants aux fonctionnalit�
 ### Décrypter ses messages
 Lorsque vous avez des messages encryptés sur Tchap Web dont vous ne pouvez pas voir le contenu, vous pouvez obtenir les clés Tchap de vos autres sessions existantes, sur Android ou iPhone. Il peut y avoir des dysfonctionnement avec les iPhone : Tchap Web n'arrive pas à obtenir les clés.
 
-Inversement, si vous avez des message encryptés sur mobile et que vous voulez les récupérer de Tchap Web, celà ne marche actuellement pas. Tchap Web n'affiche pas le dialogue pour initier l'échange en vérifiant des emojis.
+Inversement, si vous avez des message encryptés sur mobile et que vous voulez les récupérer de Tchap Web, cela ne marche actuellement pas. Tchap Web n'affiche pas le dialogue pour initier l'échange en vérifiant des emojis.
 
+Cas particulier : si vous avez Tchap Web v2 (ancienne version) dans un navigateur et Tchap Web v4 (nouvelle version) dans un autre navigateur, vous pouvez avoir des problèmes lorsque v2 récupère des messages de v4.
 
 ### Inviter des utilisateurs externes dans un salon
 Cela ne fonctionne pas actuellement.
