@@ -31,3 +31,7 @@ Le partage de salon privé depuis un lien n'est pas activable pour le moment. Le
 ### Liste rouge
 Le bouton pour mettre ou enlever son compte sur la liste rouge est pour le moment absent. 
 Les comptes qui sont déja en liste rouge restent cependant bien cachés des recherches.
+
+### Annuaire des forums publics
+Lorsqu'on recherche un forum public existant, il faut sélectionner le serveur sur lequel on veut chercher, c'est une action supplémentaire, qi est temporaire.
+![Screen Shot 2022-09-26 at 11 34 52](https://user-images.githubusercontent.com/911434/192244409-7cd63df4-58ed-4ac9-947e-ca0022ccde75.png)
