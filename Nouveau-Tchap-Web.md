@@ -24,3 +24,6 @@ Cela ne fonctionne pas actuellement.
 ### Pas de différence d'affichage entre tes salons privés et les forums publics
 Précédemment ils avaient des icônes différentes. Pour le moment il n'y a plus cette différentiation.
 La mention "ouvert aux externes" pour les salons privés ouverts aux externes est aussi absente pour le moment.
+
+### Pas de partage de salon par lien 
+Le partage de salon privé depuis un lien n'est pas activable pour le moment. Les liens créés sur l'ancienne version sont toujours actifs.
