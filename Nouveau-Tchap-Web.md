@@ -13,10 +13,10 @@ Vous pouvez utiliser l'application Android ou iPhone.
 Les utilisateurs externes, qui n'ont pas accès à certaines fonctionnalités, vont voir beaucoup de fonctionnalités qui ne marchent pas, et c'est normal. Ils verront des messages d'erreur leur disant qu'ils n'ont pas le droit d'exécuter certaines actions.
 Dans le futur, nous allons enlever les boutons correspondants aux fonctionnalités auxquelles ils n'ont pas accès, ce qui rendra l'interface plus compréhensible.
 
-### Echange de clés
-Le nouveau Tchap Web peut obtenir des clés Tchap (à l'aide de la vérification d'emojis) des autres sessions sur Android ou d'autres navigateurs web.
-Par contre il y a parfois des problèmes pour obtenir les clés d'une session sur iPhone.
-Lorsque qu'on démarre une nouvelle session sur Android, iPhone ou web, et qu'on veut obtenir les clés du nouveau Tchap Web, cela ne fonctionne pas.
+### Décrypter ses messages
+Lorsque vous avez des messages encryptés dont vous ne pouvez pas voir le contenu, vous pouvez obtenir les clés Tchap de vos autres sessions existantes, sur Android ou iPhone. Il peut y avoir des dysfonctionnement avec les iPhone : Tchap Web n'arrive pas à obtenir les clés.
+Inversement, si vous avez des message encryptés sur mobile et que vous voulez les récupérer de Tchap Web, celà ne marche actuellement pas. Tchap Web n'affiche pas le dialogue pour initier l'échange en vérifiant des emojis.
+
 
 ### Inviter des utilisateurs externes dans un salon
 Cela ne fonctionne pas actuellement.
