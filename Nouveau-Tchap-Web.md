@@ -39,3 +39,8 @@ Les comptes qui sont déja en liste rouge restent cependant bien cachés des rec
 Si vous ne trouvez pas le forum public que vous cherchez, c'est peut être qui est sur un autre serveur. Lorsqu'on recherche un forum public existant, il faut sélectionner le serveur sur lequel on veut chercher. C'est une action supplémentaire, qui est temporaire, nous allons revenir à la normale ensuite.
 
 ![Screen Shot 2022-09-26 at 11 34 52](https://user-images.githubusercontent.com/911434/192244409-7cd63df4-58ed-4ac9-947e-ca0022ccde75.png)
+
+### Répondre à un message contenant une image cause une erreur
+On voit "Quelque chose s'est mal déroulé" et la réponse n'est pas créée. Recharchez la page pour effacer l'erreur. On ne peut actuellement pas répondre à un message s'il contient une image.
+
+L'équipe y travaille [ici](https://github.com/tchapgouv/tchap-web-v4/issues/159)
