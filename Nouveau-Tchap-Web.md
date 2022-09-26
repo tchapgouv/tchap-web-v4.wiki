@@ -1,6 +1,10 @@
 Tchap Web sort sa version 4, avec une nouvelle interface et des fonctionnalités à venir !
 
-Nous sommes encore en train de développer Tchap Web v4, et nous le déployons progressivement à un cercle d'utilisateurs réduit, qui s'agrandit avec le temps. Cette version contient encore des problèmes, dont voici la liste ci dessous. Elle est mise à jour régulièrement.
+Nous sommes encore en train de développer Tchap Web v4, et nous le déployons progressivement à un cercle d'utilisateurs réduit, qui s'agrandit avec le temps. Cette version contient encore des problèmes et des petites irrégularités. Voici une liste des principaux ci dessous. Elle est mise à jour régulièrement, au fur et à mesure que nous éliminons les problèmes.
+
+Pour toute difficulté, vous pouvez nous contacter par mail à support@tchap.beta.gouv.fr. 
+
+Si vous pensez avoir trouvé un problème avec le nouveau Tchap Web, vous pouvez regarder [la liste des tickets ouverts](https://github.com/tchapgouv/tchap-web-v4/issues/) et rajouter un commentaire, ou ouvrir un nouveau ticket.
 
 ## Problèmes connus de Tchap Web v4
 Dernière version : 26 sep 2022
