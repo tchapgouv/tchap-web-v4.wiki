@@ -44,3 +44,7 @@ Si vous ne trouvez pas le forum public que vous cherchez, c'est peut être qui e
 On voit "Quelque chose s'est mal déroulé" et la réponse n'est pas créée. Recharchez la page pour effacer l'erreur. On ne peut actuellement pas répondre à un message s'il contient une image.
 
 L'équipe y travaille [ici](https://github.com/tchapgouv/tchap-web-v4/issues/159)
+
+### Inviter une personne par email peut causer des problèmes
+Quand vous voulez inviter une personne à commencer une conversation privée, ou à rejoindre un salon, et que vous spécifiez son email, celà peut ne pas marcher ou créer des conversations en double. 
+Si vous invitez la personne en tapant son nom et prénom et en la sélectionnant dans les suggestions affichées, cela fonctionne.
