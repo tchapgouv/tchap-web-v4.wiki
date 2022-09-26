@@ -33,5 +33,5 @@ Le bouton pour mettre ou enlever son compte sur la liste rouge est pour le momen
 Les comptes qui sont déja en liste rouge restent cependant bien cachés des recherches.
 
 ### Annuaire des forums publics
-Lorsqu'on recherche un forum public existant, il faut sélectionner le serveur sur lequel on veut chercher, c'est une action supplémentaire, qi est temporaire.
+Si vous ne trouvez pas le forum public que vous cherchez, c'est peut être qui est sur un autre serveur. Lorsqu'on recherche un forum public existant, il faut sélectionner le serveur sur lequel on veut chercher. C'est une action supplémentaire, qui est temporaire, nous allons revenir à la normale ensuite.
 ![Screen Shot 2022-09-26 at 11 34 52](https://user-images.githubusercontent.com/911434/192244409-7cd63df4-58ed-4ac9-947e-ca0022ccde75.png)
