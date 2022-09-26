@@ -27,3 +27,7 @@ La mention "ouvert aux externes" pour les salons privés ouverts aux externes es
 
 ### Pas de partage de salon par lien 
 Le partage de salon privé depuis un lien n'est pas activable pour le moment. Les liens créés sur l'ancienne version sont toujours actifs.
+
+### Liste rouge
+Le bouton pour mettre ou enlever son compte sur la liste rouge est pour le moment absent. 
+Les comptes qui sont déja en liste rouge restent cependant bien cachés des recherches.
