@@ -8,7 +8,7 @@ Nous sommes encore en train de développer Tchap Web v4, et nous le déployons p
 
 
 
-**Comment y accéder ?** (si vous n’avez pas basculé automatiquement)
+## Comment y accéder ?** (si vous n’avez pas basculé automatiquement)
 
 1. Sauvegardez bien vos clés, [Voici comment faire](https://tchap.beta.gouv.fr/faq#tcq07_002)
 2. Allez sur : https://www.tchap.gouv.fr/join-beta
