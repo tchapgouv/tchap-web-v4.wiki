@@ -4,9 +4,8 @@ Nous sommes encore en train de développer Tchap Web v4, et nous le déployons p
 
 **Comment y accéder ?** (si vous n’avez pas basculé automatiquement)
 
-1. Sauvegardez bien vos clés
+1. Sauvegardez bien vos clés, [Voici comment faire](https://tchap.beta.gouv.fr/faq#tcq07_002)
 2. Allez sur : https://www.tchap.gouv.fr/join-beta
-3. Actualisez (Ctrl + R)
 4. Ré-importez vos clés Tchap si nécéssaire
 
 Cette version contient encore des problèmes et des petites irrégularités. 
@@ -33,11 +32,9 @@ Les utilisateurs externes, qui n'ont pas accès à certaines fonctionnalités, v
 Dans le futur, nous allons enlever les boutons correspondants aux fonctionnalités auxquelles ils n'ont pas accès, ce qui rendra l'interface plus compréhensible.
 
 ### Déchiffrer ses messages
-Lorsque vous avez des messages chiffrés sur Tchap Web dont vous ne pouvez pas voir le contenu, vous pouvez obtenir les clés Tchap de vos autres sessions existantes, sur Android ou iPhone. Il peut y avoir des dysfonctionnement avec les iPhone : Tchap Web n'arrive pas à obtenir les clés.
+Lorsque vous avez des messages chiffrés sur Tchap Web dont vous ne pouvez pas voir le contenu, vous pouvez obtenir les clés Tchap de vos autres sessions existantes, sur Android ou iPhone. 
 
-Inversement, si vous avez des message chiffrés sur mobile et que vous voulez les récupérer de Tchap Web, cela ne marche actuellement pas. Tchap Web n'affiche pas le dialogue pour initier l'échange en vérifiant des emojis.
-
-Cas particulier : si vous avez Tchap Web v2 (ancienne version) dans un navigateur et Tchap Web v4 (nouvelle version) dans un autre navigateur, vous pouvez avoir des problèmes lorsque v2 récupère des messages de v4.
+Si vous avez Tchap Web v2 (ancienne version) dans un navigateur et Tchap Web v4 (nouvelle version) dans un autre navigateur, vous pouvez avoir des problèmes lorsque v2 récupère des messages de v4.
 
 ### Inviter une personne par email peut causer des problèmes
 Quand vous voulez inviter une personne à commencer une conversation privée, ou à rejoindre un salon, et que vous spécifiez son email, cela peut ne pas marcher ou créer des conversations en double. 
