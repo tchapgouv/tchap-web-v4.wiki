@@ -17,7 +17,7 @@ Nous sommes encore en train de développer cette version, et nous la déployons 
 * Un panel étendu de réactions par emojis 
 
 
-## Comment y accéder ?** 
+## Comment y accéder ?
 
 1. Avant toute chose, sauvegardez vos clés Tchap. ([Voici comment faire](https://tchap.beta.gouv.fr/faq#tcq07_002))
 2. Ouvrez cette URL dans votre navigateur : https://www.tchap.gouv.fr/join-beta
@@ -36,8 +36,8 @@ Merci à toutes et tous pour vos contributions, nous avons hâte de connaître v
 
 
 ## Problèmes connus de Tchap Web v4
-Dernière version : 26 sep 2022
-Version beta : 4.0.3
+Dernière version : 11 octobre 2022
+Version beta : 4.0.4
 
 ### Pas de création de compte
 Pour le moment, il n'y a pas de page pour créer un compte sur le nouveau Tchap Web. Vous pouvez utiliser l'application Android ou iPhone pour créer un compte.
