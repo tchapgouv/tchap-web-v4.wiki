@@ -1,4 +1,4 @@
-**Tchap Web sort sa version 4, avec une nouvelle interface et des fonctionnalités à venir !**
+💫 **Tchap Web sort sa version 4, avec une nouvelle interface et des fonctionnalités à venir !**
 
 
 Nous sommes encore en train de développer Tchap Web v4, et nous le déployons progressivement à un cercle d'utilisateurs réduit, qui s'agrandit avec le temps. 
@@ -17,22 +17,22 @@ Nous sommes encore en train de développer Tchap Web v4, et nous le déployons p
 * Un panel étendu de réactions par emojis 
 
 
-## Comment y accéder ?** (si vous n’avez pas basculé automatiquement)
+## Comment y accéder ?** 
 
-1. Sauvegardez bien vos clés, [Voici comment faire](https://tchap.beta.gouv.fr/faq#tcq07_002)
-2. Allez sur : https://www.tchap.gouv.fr/join-beta
-4. Ré-importez vos clés Tchap si nécéssaire
+1. Avant toute chose, sauvegardez vos clés Tchap. ([Voici comment faire](https://tchap.beta.gouv.fr/faq#tcq07_002))
+1. Ouvrez cette URL dans votre navigateur : https://www.tchap.gouv.fr/join-beta
+1. Bienvenue sur le nouveau Tchap !
+
+Si le changement de version a provoqué une déconnexion, réimportez vos clés Tchap en suivant [cette procédure](https://tchap.beta.gouv.fr/faq#tcq07_003).
 
 Cette version contient encore des problèmes et des petites irrégularités. 
 Voici une liste des principaux ci dessous. Elle est mise à jour régulièrement, au fur et à mesure que nous éliminons les problèmes.
 
 Pour toute difficulté, vous pouvez nous contacter par mail à support@tchap.beta.gouv.fr. 
 
-Si vous pensez avoir trouvé un problème avec le nouveau Tchap Web, vous pouvez regarder [la liste des tickets ouverts](https://github.com/tchapgouv/tchap-web-v4/issues/)
+Vous pouvez également regarder [la liste des tickets ouverts](https://github.com/tchapgouv/tchap-web-v4/issues/)
 
 Merci à toutes et tous pour vos contributions, nous avons hâte de connaître vos retours 🙌
-
-L’Équipe Tchap
 
 
 ## Problèmes connus de Tchap Web v4
