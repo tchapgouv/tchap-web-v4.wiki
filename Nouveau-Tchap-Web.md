@@ -12,13 +12,17 @@ Nous sommes encore en train de développer cette version, et nous la déployons 
 
 ![Capture d’écran 2022-10-11 à 17 04 01](https://user-images.githubusercontent.com/45665538/195139130-de622efb-113b-45ae-b215-e77638a3e673.png)
 
+![Capture d’écran 2022-10-11 à 18 00 10](https://user-images.githubusercontent.com/45665538/195141993-93430724-b10a-41be-a741-66b60e6f2cd5.png)
+
+
 
 ### Nouvelle organisation des messages
 
 * Présentation des messages sous forme de bulles
 * Un panel étendu de réactions par emojis 
 
-![Capture d’écran 2022-10-11 à 17 57 01](https://user-images.githubusercontent.com/45665538/195141197-7897e6a5-24bd-46b6-9e9f-f71c3bb19769.png)
+
+![Capture d’écran 2022-10-11 à 17 58 25](https://user-images.githubusercontent.com/45665538/195141564-97097f55-59c9-408b-b25e-bb6f1c6cbe5b.png)
 
 
 ## Comment y accéder ?
