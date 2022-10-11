@@ -1,11 +1,17 @@
 **Tchap Web sort sa version 4, avec une nouvelle interface et des fonctionnalités à venir !**
+Version beta : 4.0.3
 
 Nous sommes encore en train de développer Tchap Web v4, et nous le déployons progressivement à un cercle d'utilisateurs réduit, qui s'agrandit avec le temps. 
 
 ## Les nouveautés
 
-### répondez à vos interlocuteurs en créant des fils de message
+### une nouvelle interface
+...
 
+### répondez à vos interlocuteurs en créant des fils de message
+screenshot?
+
+....
 
 
 ## Comment y accéder ?** (si vous n’avez pas basculé automatiquement)
