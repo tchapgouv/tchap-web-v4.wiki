@@ -1,7 +1,7 @@
 # 💫 Tchap Web sort sa version 4, avec une nouvelle interface et des fonctionnalités à venir !
 
 
-Nous sommes encore en train de développer Tchap Web v4, et nous le déployons progressivement à un cercle d'utilisateurs réduit, qui s'agrandit avec le temps. 
+Nous sommes encore en train de développer cette version, et nous la déployons progressivement à un cercle d'utilisateurs qui s'agrandit avec le temps. 
 
 ## Quoi de neuf sur Tchap web ? 
 
