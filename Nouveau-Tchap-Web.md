@@ -3,15 +3,18 @@
 
 Nous sommes encore en train de développer Tchap Web v4, et nous le déployons progressivement à un cercle d'utilisateurs réduit, qui s'agrandit avec le temps. 
 
-## Les nouveautés
+## Quoi de neuf sur Tchap web ? 
 
-### une nouvelle interface
-...
+### Une nouvelle interface épurée et intuitive
 
-### répondez à vos interlocuteurs en créant des fils de message
-screenshot?
+* Nouvelles couleurs
+* Disponibilité d'un mode sombre
 
-....
+### Nouvelle organisation des messages
+
+* Présentation des messages sous forme de bulles
+* Possibilité d'ouvrir des fils de discussion
+* Un panel étendu de réactions par emojis 
 
 
 ## Comment y accéder ?** (si vous n’avez pas basculé automatiquement)
