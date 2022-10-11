@@ -1,4 +1,4 @@
-💫 **Tchap Web sort sa version 4, avec une nouvelle interface et des fonctionnalités à venir !**
+# 💫 Tchap Web sort sa version 4, avec une nouvelle interface et des fonctionnalités à venir !
 
 
 Nous sommes encore en train de développer Tchap Web v4, et nous le déployons progressivement à un cercle d'utilisateurs réduit, qui s'agrandit avec le temps. 
@@ -20,8 +20,8 @@ Nous sommes encore en train de développer Tchap Web v4, et nous le déployons p
 ## Comment y accéder ?** 
 
 1. Avant toute chose, sauvegardez vos clés Tchap. ([Voici comment faire](https://tchap.beta.gouv.fr/faq#tcq07_002))
-1. Ouvrez cette URL dans votre navigateur : https://www.tchap.gouv.fr/join-beta
-1. Bienvenue sur le nouveau Tchap !
+2. Ouvrez cette URL dans votre navigateur : https://www.tchap.gouv.fr/join-beta
+3. Bienvenue sur le nouveau Tchap !
 
 Si le changement de version a provoqué une déconnexion, réimportez vos clés Tchap en suivant [cette procédure](https://tchap.beta.gouv.fr/faq#tcq07_003).
 
