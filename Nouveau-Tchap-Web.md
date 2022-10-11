@@ -25,7 +25,7 @@ Voici une liste des principaux ci dessous. Elle est mise à jour régulièrement
 
 Pour toute difficulté, vous pouvez nous contacter par mail à support@tchap.beta.gouv.fr. 
 
-Si vous pensez avoir trouvé un problème avec le nouveau Tchap Web, vous pouvez regarder [la liste des tickets ouverts](https://github.com/tchapgouv/tchap-web-v4/issues/) et rajouter un commentaire, ou ouvrir un nouveau ticket.
+Si vous pensez avoir trouvé un problème avec le nouveau Tchap Web, vous pouvez regarder [la liste des tickets ouverts](https://github.com/tchapgouv/tchap-web-v4/issues/)
 
 Merci à toutes et tous pour vos contributions, nous avons hâte de connaître vos retours 🙌
 
