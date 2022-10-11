@@ -4,7 +4,7 @@ Nous sommes encore en train de développer Tchap Web v4, et nous le déployons p
 
 ## Les nouveautés
 
-...
+### répondez à vos interlocuteurs en créant des fils de message
 
 
 
