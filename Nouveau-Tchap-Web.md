@@ -1,5 +1,5 @@
 **Tchap Web sort sa version 4, avec une nouvelle interface et des fonctionnalités à venir !**
-Version beta : 4.0.3
+
 
 Nous sommes encore en train de développer Tchap Web v4, et nous le déployons progressivement à un cercle d'utilisateurs réduit, qui s'agrandit avec le temps. 
 
@@ -34,6 +34,7 @@ L’Équipe Tchap
 
 ## Problèmes connus de Tchap Web v4
 Dernière version : 26 sep 2022
+Version beta : 4.0.3
 
 ### Pas de création de compte
 Pour le moment, il n'y a pas de page pour créer un compte sur le nouveau Tchap Web. Vous pouvez utiliser l'application Android ou iPhone pour créer un compte.
