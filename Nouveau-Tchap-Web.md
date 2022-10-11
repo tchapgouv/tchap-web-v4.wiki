@@ -39,6 +39,10 @@ Inversement, si vous avez des message chiffrés sur mobile et que vous voulez le
 
 Cas particulier : si vous avez Tchap Web v2 (ancienne version) dans un navigateur et Tchap Web v4 (nouvelle version) dans un autre navigateur, vous pouvez avoir des problèmes lorsque v2 récupère des messages de v4.
 
+### Inviter une personne par email peut causer des problèmes
+Quand vous voulez inviter une personne à commencer une conversation privée, ou à rejoindre un salon, et que vous spécifiez son email, cela peut ne pas marcher ou créer des conversations en double. 
+Si vous invitez la personne en tapant son nom et prénom et en la sélectionnant dans les suggestions affichées, cela fonctionne.
+
 ### Inviter des utilisateurs externes dans un salon
 Cela ne fonctionne pas actuellement.
 
@@ -64,7 +68,3 @@ Si vous ne trouvez pas le forum public que vous cherchez, c'est peut être qu'il
 On voit "Quelque chose s'est mal déroulé" et la réponse n'est pas créée. Actualisez la page pour effacer l'erreur. On ne peut actuellement pas répondre à un message s'il contient une image.
 
 L'équipe y travaille [ici](https://github.com/tchapgouv/tchap-web-v4/issues/159)
-
-### Inviter une personne par email peut causer des problèmes
-Quand vous voulez inviter une personne à commencer une conversation privée, ou à rejoindre un salon, et que vous spécifiez son email, cela peut ne pas marcher ou créer des conversations en double. 
-Si vous invitez la personne en tapant son nom et prénom et en la sélectionnant dans les suggestions affichées, cela fonctionne.
