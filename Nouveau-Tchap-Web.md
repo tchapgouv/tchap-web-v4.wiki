@@ -10,11 +10,15 @@ Nous sommes encore en train de développer cette version, et nous la déployons 
 * Nouvelles couleurs
 * Disponibilité d'un mode sombre
 
+![Capture d’écran 2022-10-11 à 17 04 01](https://user-images.githubusercontent.com/45665538/195139130-de622efb-113b-45ae-b215-e77638a3e673.png)
+
+
 ### Nouvelle organisation des messages
 
 * Présentation des messages sous forme de bulles
-* Possibilité d'ouvrir des fils de discussion
 * Un panel étendu de réactions par emojis 
+
+![Capture d’écran 2022-10-11 à 17 57 01](https://user-images.githubusercontent.com/45665538/195141197-7897e6a5-24bd-46b6-9e9f-f71c3bb19769.png)
 
 
 ## Comment y accéder ?
