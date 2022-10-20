@@ -44,8 +44,7 @@ Merci à toutes et tous pour vos contributions, nous avons hâte de connaître v
 
 
 ## Problèmes connus de Tchap Web v4
-Dernière version : 20 octobre 2022
-Version beta : 4.0.5
+Dernière version : 20 octobre 2022 - Version 4.0.5
 
 ### Pas de création de compte
 Pour le moment, il n'y a pas de page pour créer un compte sur le nouveau Tchap Web. Vous pouvez utiliser l'application Android ou iPhone pour créer un compte.
