@@ -44,8 +44,8 @@ Merci à toutes et tous pour vos contributions, nous avons hâte de connaître v
 
 
 ## Problèmes connus de Tchap Web v4
-Dernière version : 11 octobre 2022
-Version beta : 4.0.4
+Dernière version : 20 octobre 2022
+Version beta : 4.0.5
 
 ### Pas de création de compte
 Pour le moment, il n'y a pas de page pour créer un compte sur le nouveau Tchap Web. Vous pouvez utiliser l'application Android ou iPhone pour créer un compte.
@@ -60,18 +60,6 @@ Lorsque vous avez des messages chiffrés sur Tchap Web dont vous ne pouvez pas v
 
 Si vous avez Tchap Web v2 (ancienne version) dans un navigateur et Tchap Web v4 (nouvelle version) dans un autre navigateur, vous pouvez avoir des problèmes lorsque v2 récupère des messages de v4.
 
-### Inviter une personne par email peut causer des problèmes
-Quand vous voulez inviter une personne à commencer une conversation privée, ou à rejoindre un salon, et que vous spécifiez son email, cela peut ne pas marcher ou créer des conversations en double. 
-Si vous invitez la personne en tapant son nom et prénom et en la sélectionnant dans les suggestions affichées, cela fonctionne.
-
-### Inviter des utilisateurs externes dans un salon
-Cela ne fonctionne pas actuellement.
-
-### Pas de différence d'affichage entre les salons privés et les forums publics
-Précédemment ils avaient des icônes différentes. Pour le moment il n'y a plus cette différentiation.
-
-La mention "ouvert aux externes" pour les salons privés ouverts aux externes est aussi absente pour le moment.
-
 ### Pas de partage de salon par lien 
 Le partage de salon privé depuis un lien n'est pas activable pour le moment. Les liens créés sur l'ancienne version sont toujours actifs.
 
@@ -79,11 +67,6 @@ Le partage de salon privé depuis un lien n'est pas activable pour le moment. Le
 Le bouton pour mettre ou enlever son compte sur la liste rouge est pour le moment absent. 
 
 Les comptes qui sont déjà en liste rouge restent cependant bien cachés des recherches.
-
-### Répondre à un message contenant une image cause une erreur
-On voit "Quelque chose s'est mal déroulé" et la réponse n'est pas créée. Actualisez la page pour effacer l'erreur. On ne peut actuellement pas répondre à un message s'il contient une image.
-
-L'équipe y travaille [ici](https://github.com/tchapgouv/tchap-web-v4/issues/159)
 
 ### Annuaire des forums publics
 Si vous ne trouvez pas le forum public que vous cherchez, c'est peut être qu'il est sur un autre serveur. Lorsqu'on recherche un forum public existant, il faut sélectionner le serveur sur lequel on veut chercher. C'est une action supplémentaire, qui est temporaire, nous allons revenir à la normale ensuite.
