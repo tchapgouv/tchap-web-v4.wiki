@@ -60,6 +60,13 @@ Lorsque vous avez des messages chiffrés sur Tchap Web dont vous ne pouvez pas v
 
 Si vous avez Tchap Web v2 (ancienne version) dans un navigateur et Tchap Web v4 (nouvelle version) dans un autre navigateur, vous pouvez avoir des problèmes lorsque v2 récupère des messages de v4.
 
+### Les destinataires de vos messages n'arrivent pas à les déchiffrer
+Vous voyez vos messages et ceux de vos interlocuteurs, mais vos interlocuteurs voient vos messages encryptés (ne voient pas le contenu).
+
+Ce problème est en cours d'investigation. Il nous serait très utile d'avoir votre retour si c'est votre cas, vous pouvez nous envoyer vos journaux pour que nous comprenions ce qui se passe, en allant dans Paramètres > Aide et A propos > Envoyer les journaux de débogage. Vous pouvez également nous en parler sur le [forum des beta-testeurs](https://www.tchap.gouv.fr/#/room/#TchapBtatesteursWebUW04vo6AmAs:agent.dinum.tchap.gouv.fr) ou à support@tchap.beta.gouv.fr.
+
+Le problème est souvent résolu en rechargeant la page (ctrl+R). Si ce n'est pas suffisant, essayez Paramètres > Aide et A propos > Vider le cache et recharger. Dans tous les cas laissez-nous une petite note pour nous dire ce qui a marché !
+
 ### Pas de partage de salon par lien 
 Le partage de salon privé depuis un lien n'est pas activable pour le moment. Les liens créés sur l'ancienne version sont toujours actifs.
 
