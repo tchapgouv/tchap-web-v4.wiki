@@ -42,7 +42,9 @@ git tag tchap-4.0.0_1.11.5
 git push origin tchap-4.0.0_1.11.5
 ```
 
-DO NOT CREATE RELEASE BY HAND. The CI should create the release : https://github.com/tchapgouv/tchap-web-v4/releases/tag/tchap-4.0.0_1.11.5 with all assets
+DO NOT CREATE RELEASE BY HAND. The CI should create the release : https://github.com/tchapgouv/tchap-web-v4/releases/tag/tchap-4.0.0_1.11.5 with all assets.
+
+For the next steps, go see the wiki in the infra repo.
 
 ### Create patch
 Create a patch of matrix-react-sdk for a new feature :
