@@ -67,6 +67,10 @@ Ce problème est en cours d'investigation. Il nous serait très utile d'avoir vo
 
 Le problème est souvent résolu en rechargeant la page (ctrl+R). Si ce n'est pas suffisant, essayez Paramètres > Aide et A propos > Vider le cache et recharger. Dans tous les cas laissez-nous une petite note pour nous dire ce qui a marché !
 
+### Les notifications de bureau ont disparu
+Les notifications sonores et visuelles dans le coin de l'écran ont disparu pour certains de nos utilisateurs. 
+Suivi du problème : https://github.com/tchapgouv/tchap-web-v4/issues/267
+
 ### Pas de partage de salon par lien 
 Le partage de salon privé depuis un lien n'est pas activable pour le moment. Les liens créés sur l'ancienne version sont toujours actifs.
 
