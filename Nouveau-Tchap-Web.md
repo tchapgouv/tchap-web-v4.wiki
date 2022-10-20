@@ -63,7 +63,7 @@ Si vous avez Tchap Web v2 (ancienne version) dans un navigateur et Tchap Web v4 
 ### Les destinataires de vos messages n'arrivent pas à les déchiffrer
 Vous voyez vos messages et ceux de vos interlocuteurs, mais vos interlocuteurs voient vos messages encryptés (ne voient pas le contenu).
 
-Ce problème est en cours d'investigation. Il nous serait très utile d'avoir votre retour si c'est votre cas, vous pouvez nous envoyer vos journaux pour que nous comprenions ce qui se passe, en allant dans Paramètres > Aide et A propos > Envoyer les journaux de débogage. Vous pouvez également nous en parler sur le [forum des beta-testeurs](https://www.tchap.gouv.fr/#/room/#TchapBtatesteursWebUW04vo6AmAs:agent.dinum.tchap.gouv.fr) ou à support@tchap.beta.gouv.fr.
+Ce problème est en cours d'investigation, nous cherchons activement des retours ! Si vous le voyez arriver, vous pouvez nous envoyer vos journaux pour que nous comprenions ce qui se passe, en allant dans Paramètres > Aide et A propos > Envoyer les journaux de débogage. Vous pouvez également nous en parler sur le [forum des beta-testeurs](https://www.tchap.gouv.fr/#/room/#TchapBtatesteursWebUW04vo6AmAs:agent.dinum.tchap.gouv.fr) ou à support@tchap.beta.gouv.fr.
 
 Le problème est souvent résolu en rechargeant la page (ctrl+R). Si ce n'est pas suffisant, essayez Paramètres > Aide et A propos > Vider le cache et recharger. Dans tous les cas laissez-nous une petite note pour nous dire ce qui a marché !
 
