@@ -82,3 +82,13 @@ Les comptes qui sont déjà en liste rouge restent cependant bien cachés des re
 Si vous ne trouvez pas le forum public que vous cherchez, c'est peut être qu'il est sur un autre serveur. Lorsqu'on recherche un forum public existant, il faut sélectionner le serveur sur lequel on veut chercher. C'est une action supplémentaire, qui est temporaire, nous allons revenir à la normale ensuite.
 
 ![Screen Shot 2022-09-26 at 11 34 52](https://user-images.githubusercontent.com/911434/192244409-7cd63df4-58ed-4ac9-947e-ca0022ccde75.png)
+
+### Invitation en masse
+Il est possible d'inviter en masse en copiant et collant une liste d'emails séparé par une virgule : 
+prenom1.nom1@beta.gouv.fr,prenom2.nom2@beta.gouv.fr,prenom3.nom3@beta.gouv.fr
+
+<img width="727" alt="Screenshot 2022-10-21 at 18 08 33" src="https://user-images.githubusercontent.com/3725676/197240900-95adcfc0-9574-434e-90e2-fbee193f014e.png">
+
+
+
+
