@@ -5,7 +5,6 @@
   * Faire une demande à l'equipe Android pour les dernières evolutions graphiques (ils ont un Figma)
 * Auth
   * Passer par Sydent (IdentityServer) pour obtenir le HomeServer de l'utilisateur, voir ce qui est simplifiable
-* Pièces jointe et antivirus
 * Tests qui marchent et en CI
 
 ### Modifications
@@ -14,12 +13,18 @@
 * Theme et UI
   * Config: brand & branding
   * Config: default_theme
-  * FIXME: J'ai pas pu ajouter un thème, 'light' est défini en dur dans le code, ce qui empêche le setting de nouveaux themes normalement
   * Config: embeddedPages ?
   * Config: disable_custom_urls
 * Auth
   * Config: default_server_config définition du HS et IS de base
   * 
+
+### README
+- alias links
+- patch 
+- customisation
+- nvm
+
 
 ### Release Process
 If we want a new release , let's take the new release of : 4.0.0_1.11.5
