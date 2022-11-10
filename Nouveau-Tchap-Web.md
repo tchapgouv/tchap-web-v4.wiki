@@ -44,10 +44,7 @@ Merci à toutes et tous pour vos contributions, nous avons hâte de connaître v
 
 
 ## Problèmes connus de Tchap Web v4
-Dernière version : 20 octobre 2022 - Version 4.0.5
-
-### Pas de création de compte
-Pour le moment, il n'y a pas de page pour créer un compte sur le nouveau Tchap Web. Vous pouvez utiliser l'application Android ou iPhone pour créer un compte.
+Dernière version : 10 novembre 2022 - Version 4.1.0
 
 ### Utilisateurs externes
 Les utilisateurs externes, qui n'ont pas accès à certaines fonctionnalités, vont voir beaucoup de fonctionnalités qui ne marchent pas, et c'est normal. Ils verront des messages d'erreur leur disant qu'ils n'ont pas le droit d'exécuter certaines actions.
