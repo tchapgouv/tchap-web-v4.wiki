@@ -1,6 +1,6 @@
-## To launch tchap-web-v4
+## To launch tchap-web-v4 the first time
 
-1. yarn install
+1. ./scripts/layered.with.version.sh (if not the first time yarn install is enough)
 
 2. yarn patch-make > which is equivalent to ./tchap-web-v4/scripts/[layered.with.version.sh](http://layered.with.version.sh/) (to link the patches)
 
