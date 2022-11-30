@@ -44,3 +44,4 @@ Ex:
 ## Objectives for the repo
 1. We need to be able to update the forked libs (matrix react et matrix js + element web) and know what was modified and what might have been broken.
 2. We must remain independant and safe from too much maintenance.
+3. Write the least possible patches.
