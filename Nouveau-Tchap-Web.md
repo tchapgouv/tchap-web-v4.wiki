@@ -28,7 +28,7 @@ Nous sommes encore en train de développer cette version, et nous la déployons 
 ## Comment y accéder ?
 
 1. Avant toute chose, sauvegardez vos clés Tchap. ([Voici comment faire](https://tchap.beta.gouv.fr/faq#tcq07_002))
-2. Ouvrez cette URL dans votre navigateur : https://www.tchap.gouv.fr/rejoindre-tchap-version-4
+2. Ouvrez cette URL dans votre navigateur : https://www.tchap.gouv.fr/join-new
 3. Bienvenue sur le nouveau Tchap !
 
 Si le changement de version a provoqué une déconnexion, réimportez vos clés Tchap en suivant [cette procédure](https://tchap.beta.gouv.fr/faq#tcq07_003).
