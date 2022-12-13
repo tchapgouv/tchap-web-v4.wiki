@@ -1,7 +1,8 @@
 ## 💫 Tchap Web sort sa version 4, avec une nouvelle interface et des fonctionnalités à venir !
 
+Après une phase de béta-test de deux mois, le mercredi 13 décembre à partir de 16h, tous les utilisateurs auront accès à la nouvelle version de Tchap Web.
 
-Nous sommes encore en train de développer cette version, et nous la déployons progressivement à un cercle d'utilisateurs qui s'agrandit avec le temps. 
+Merci à tous nos béta-testeurs pour les riches retours d'expérience qu'ils nous ont partagés.
 
 ## Quoi de neuf sur Tchap web ? 
 
