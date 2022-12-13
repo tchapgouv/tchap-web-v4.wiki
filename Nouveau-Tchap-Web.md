@@ -27,14 +27,11 @@ Nous sommes encore en train de développer cette version, et nous la déployons 
 
 ## Comment y accéder ?
 
-1. Avant toute chose, sauvegardez vos clés Tchap. ([Voici comment faire](https://tchap.beta.gouv.fr/faq#tcq07_002))
-2. Ouvrez cette URL dans votre navigateur : https://www.tchap.gouv.fr/join-new
-3. Bienvenue sur le nouveau Tchap !
+Tous les utilisateurs de Tchap Web sont automatiquement migrés sur la nouvelle version. Cette migration est indolore et ne provoque normalement pas de déconnexion.
 
-Si le changement de version a provoqué une déconnexion, réimportez vos clés Tchap en suivant [cette procédure](https://tchap.beta.gouv.fr/faq#tcq07_003).
+Cette version contient encore quelques petites irrégularités. 
 
-Cette version contient encore des problèmes et des petites irrégularités. 
-Voici une liste des principaux ci dessous. Elle est mise à jour régulièrement, au fur et à mesure que nous éliminons les problèmes.
+Voici une liste des principaux sujets ci dessous. Cette liste est régulièrement mise à jour au fur et à mesure que nous éliminons les problèmes.
 
 Pour toute difficulté, vous pouvez nous contacter par mail à support@tchap.beta.gouv.fr. 
 
@@ -44,7 +41,7 @@ Merci à toutes et tous pour vos contributions, nous avons hâte de connaître v
 
 
 ## Problèmes connus de Tchap Web v4
-Dernière version : 10 novembre 2022 - Version 4.1.0
+Dernière version : 13 novembre 2022 - Version 4.1.3
 
 ### Utilisateurs externes
 Les utilisateurs externes, qui n'ont pas accès à certaines fonctionnalités, vont voir beaucoup de fonctionnalités qui ne marchent pas, et c'est normal. Ils verront des messages d'erreur leur disant qu'ils n'ont pas le droit d'exécuter certaines actions.
@@ -54,14 +51,16 @@ Dans le futur, nous allons enlever les boutons correspondants aux fonctionnalit�
 ### Déchiffrer ses messages
 Lorsque vous avez des messages chiffrés sur Tchap Web dont vous ne pouvez pas voir le contenu, vous pouvez obtenir les clés Tchap de vos autres sessions existantes, sur Android ou iPhone. 
 
-Si vous avez Tchap Web v2 (ancienne version) dans un navigateur et Tchap Web v4 (nouvelle version) dans un autre navigateur, vous pouvez avoir des problèmes lorsque v2 récupère des messages de v4.
 
-### Les destinataires de vos messages n'arrivent pas à les déchiffrer
+### Vos interlocuteurs n'arrivent pas à lire vos messages (ils sont encryptés)
 Vous voyez vos messages et ceux de vos interlocuteurs, mais vos interlocuteurs voient vos messages encryptés (ne voient pas le contenu).
 
 Ce problème est en cours d'investigation, nous cherchons activement des retours ! Si vous le voyez arriver, vous pouvez nous envoyer vos journaux pour que nous comprenions ce qui se passe, en allant dans Paramètres > Aide et A propos > Envoyer les journaux de débogage. Vous pouvez également nous en parler sur le [forum des beta-testeurs](https://www.tchap.gouv.fr/#/room/#TchapBtatesteursWebUW04vo6AmAs:agent.dinum.tchap.gouv.fr) ou à support@tchap.beta.gouv.fr.
 
-Le problème est souvent résolu en rechargeant la page (ctrl+R). Si ce n'est pas suffisant, essayez Paramètres > Aide et A propos > Vider le cache et recharger. Dans tous les cas laissez-nous une petite note pour nous dire ce qui a marché !
+Le problème est souvent résolu en rechargeant la page (ctrl+R). Si ce n'est pas suffisant, essayez Paramètres > Aide et A propos > Vider le cache et recharger. Dans tous les cas laissez-nous une petite note pour nous dire ce qui a fonctionné pour vous.
+
+### Vous n'arrivez pas à lire les messages d'un de vos contacts
+Les messages d'un de vos contacts sont encryptés. Il se peut que cet utilisateur se retrouve dans le bug décrit ci-dessus. Envoyez lui les recommandations ci-dessus afin de débloquer la situation.
 
 ### Les notifications de bureau ont disparu
 Les notifications sonores et visuelles dans le coin de l'écran ont disparu pour certains de nos utilisateurs. 
@@ -71,12 +70,12 @@ Suivi du problème : https://github.com/tchapgouv/tchap-web-v4/issues/267
 Le partage de salon privé depuis un lien n'est pas activable pour le moment. Les liens créés sur l'ancienne version sont toujours actifs.
 
 ### Liste rouge
-Le bouton pour mettre ou enlever son compte sur la liste rouge est pour le moment absent. 
+Le bouton pour ajouter ou enlever son compte de la liste rouge n'est pas présent dans la nouvelle version web. Cette option existe toujours  dans les versions mobile Android ou Apple. 
 
 Les comptes qui sont déjà en liste rouge restent cependant bien cachés des recherches.
 
 ### Annuaire des forums publics
-Si vous ne trouvez pas le forum public que vous cherchez, c'est peut être qu'il est sur un autre serveur. Lorsqu'on recherche un forum public existant, il faut sélectionner le serveur sur lequel on veut chercher. C'est une action supplémentaire, qui est temporaire, nous allons revenir à la normale ensuite.
+Si vous ne trouvez pas le forum public que vous cherchez, c'est peut être qu'il est sur un autre annuaure. Lorsqu'on recherche un forum public existant, il faut sélectionner l'annuaire sur lequel on veut chercher. C'est une action supplémentaire, qui est temporaire, nous allons revenir à la normale ensuite.
 
 ![Screen Shot 2022-09-26 at 11 34 52](https://user-images.githubusercontent.com/911434/192244409-7cd63df4-58ed-4ac9-947e-ca0022ccde75.png)
 
