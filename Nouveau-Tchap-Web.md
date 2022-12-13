@@ -30,6 +30,8 @@ Merci à tous nos béta-testeurs pour les riches retours d'expérience qu'ils no
 
 Tous les utilisateurs de Tchap Web sont automatiquement migrés sur la nouvelle version. Cette migration est indolore et ne provoque normalement pas de déconnexion.
 
+[https://www.tchap.gouv.fr](https://www.tchap.gouv.fr/)
+
 Cette version contient encore quelques petites irrégularités. 
 
 Voici une liste des principaux sujets ci dessous. Cette liste est régulièrement mise à jour au fur et à mesure que nous éliminons les problèmes.
@@ -39,7 +41,6 @@ Pour toute difficulté, vous pouvez nous contacter par mail à support@tchap.bet
 Vous pouvez également regarder [la liste des tickets ouverts](https://github.com/tchapgouv/tchap-web-v4/issues/)
 
 Merci à toutes et tous pour vos contributions, nous avons hâte de connaître vos retours 🙌
-
 
 ## Problèmes connus de Tchap Web v4
 Dernière version : 13 novembre 2022 - Version 4.1.3
