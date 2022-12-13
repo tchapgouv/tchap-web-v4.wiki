@@ -32,18 +32,16 @@ Tous les utilisateurs de Tchap Web sont automatiquement migrés sur la nouvelle 
 
 [https://www.tchap.gouv.fr](https://www.tchap.gouv.fr/)
 
-Cette version contient encore quelques petites irrégularités. 
-
-Voici une liste des principaux sujets ci dessous. Cette liste est régulièrement mise à jour au fur et à mesure que nous éliminons les problèmes.
+Cette version contient encore quelques petites irrégularités dont voici une liste. Cette liste est régulièrement mise à jour au fur et à mesure que nous éliminons les problèmes.
 
 Pour toute difficulté, vous pouvez nous contacter par mail à support@tchap.beta.gouv.fr. 
 
-Vous pouvez également regarder [la liste des tickets ouverts](https://github.com/tchapgouv/tchap-web-v4/issues/)
+Vous pouvez également parcourir [la liste des tickets ouverts](https://github.com/tchapgouv/tchap-web-v4/issues/) afin de connaitre l'avancé du traitement des anomalies.
 
 Merci à toutes et tous pour vos contributions, nous avons hâte de connaître vos retours 🙌
 
 ## Problèmes connus de Tchap Web v4
-Dernière version : 13 novembre 2022 - Version 4.1.3
+Dernière version : 13 décembre 2022 - Version 4.1.3
 
 ### Utilisateurs externes
 Les utilisateurs externes, qui n'ont pas accès à certaines fonctionnalités, vont voir beaucoup de fonctionnalités qui ne marchent pas, et c'est normal. Ils verront des messages d'erreur leur disant qu'ils n'ont pas le droit d'exécuter certaines actions.
