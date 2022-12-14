@@ -57,7 +57,7 @@ Vous voyez vos messages et ceux de vos interlocuteurs, mais vos interlocuteurs v
 
 Ce problème est en cours d'investigation, nous cherchons activement des retours ! Si vous le voyez arriver, vous pouvez nous envoyer vos journaux pour que nous comprenions ce qui se passe, en allant dans Paramètres > Aide et A propos > Envoyer les journaux de débogage. Vous pouvez également nous en parler sur le [forum des beta-testeurs](https://www.tchap.gouv.fr/#/room/#TchapBtatesteursWebUW04vo6AmAs:agent.dinum.tchap.gouv.fr) ou à support@tchap.beta.gouv.fr.
 
-Le problème est souvent résolu en rechargeant la page (ctrl+R). Si ce n'est pas suffisant, essayez Paramètres > Aide et A propos > Vider le cache et recharger. Dans tous les cas laissez-nous une petite note pour nous dire ce qui a fonctionné pour vous.
+Le problème est souvent résolu en rechargeant la page (Ctrl+Shift+R). Si ce n'est pas suffisant, essayez Paramètres > Aide et A propos > Vider le cache et recharger. Dans tous les cas laissez-nous une petite note pour nous dire ce qui a fonctionné pour vous.
 
 ### Vous n'arrivez pas à lire les messages d'un de vos contacts
 Les messages d'un de vos contacts sont encryptés. Il se peut que cet utilisateur se retrouve dans le bug décrit ci-dessus. Envoyez lui les recommandations ci-dessus afin de débloquer la situation.
