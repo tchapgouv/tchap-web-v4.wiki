@@ -1,15 +1,15 @@
 ## 💫 Tchap Web sort sa version 4, avec une nouvelle interface et des fonctionnalités à venir !
 
-Après une phase de béta-test de deux mois, le mercredi 14 décembre 2022 à partir de 16h, tout le monde aura accès à la nouvelle version de Tchap Web.
+Après une phase de beta-test de deux mois, le mercredi 14 décembre 2022 à partir de 16h, tout les utilisateurs auront accès à la nouvelle version de Tchap Web.
 
-Merci à tous nos béta-testeurs pour les riches retours d'expérience qu'ils nous ont partagés.
+Merci à tous nos beta-testeurs pour les riches retours d'expérience qu'ils nous ont partagés.
 
 ## Quoi de neuf sur Tchap web ? 
 
 ### Une nouvelle interface épurée et intuitive
 
 * Nouvelles couleurs
-* Disponibilité d'un mode sombre
+* Mise à disposition d'un mode sombre
 
 ![Capture d’écran 2022-10-11 à 17 04 01](https://user-images.githubusercontent.com/45665538/195139130-de622efb-113b-45ae-b215-e77638a3e673.png)
 
@@ -19,7 +19,7 @@ Merci à tous nos béta-testeurs pour les riches retours d'expérience qu'ils no
 
 ### Nouvelle organisation des messages
 
-* Présentation des messages sous forme de bulles
+* Présentation des messages sous forme de bulles (modifiable dans les paramètres)
 * Un panel étendu de réactions par emojis 
 
 
@@ -28,11 +28,11 @@ Merci à tous nos béta-testeurs pour les riches retours d'expérience qu'ils no
 
 ## Comment y accéder ?
 
-Tous les utilisateurs de Tchap Web sont automatiquement migrés sur la nouvelle version. Cette migration est indolore et ne provoque normalement pas de déconnexion.
+Tous les utilisateurs de Tchap Web sont automatiquement migrés sur la nouvelle version. Cette migration est transparente et ne provoque normalement pas de déconnexion.
 
 [https://www.tchap.gouv.fr](https://www.tchap.gouv.fr/)
 
-Cette version contient encore quelques petites irrégularités dont voici une liste. Cette liste est régulièrement mise à jour au fur et à mesure que nous éliminons les problèmes.
+Cette version contient encore quelques petites irrégularités dont voici une liste. Cette liste est régulièrement mise à jour au fur et à mesure de l'élimination des problèmes.
 
 Pour toute difficulté, vous pouvez nous contacter par mail à support@tchap.beta.gouv.fr. 
 
@@ -44,7 +44,7 @@ Merci à toutes et tous pour vos contributions, nous avons hâte de connaître v
 Dernière version : 14 décembre 2022 - Version 4.1.4
 
 ### Utilisateurs externes
-Les utilisateurs externes, qui n'ont pas accès à certaines fonctionnalités, vont voir beaucoup de fonctionnalités qui ne marchent pas, et c'est normal. Ils verront des messages d'erreur leur disant qu'ils n'ont pas le droit d'exécuter certaines actions.
+Les utilisateurs externes, qui n'ont pas accès à certaines fonctionnalités, vont voir beaucoup de fonctionnalités qui ne leur paraitront ne pas fonctionner. cette situation est normale. Des messages d'erreur les avertirons en leur indiquant qu'ils n'ont pas le droit d'exécuter certaines actions.
 
 Dans le futur, nous allons enlever les boutons correspondants aux fonctionnalités auxquelles ils n'ont pas accès, ce qui rendra l'interface plus compréhensible.
 
@@ -77,7 +77,7 @@ Le bouton pour ajouter ou enlever son compte de la liste rouge n'est pas présen
 Les comptes qui sont déjà en liste rouge restent cependant bien cachés des recherches.
 
 ### Annuaire des forums publics
-Si vous ne trouvez pas le forum public que vous cherchez, c'est peut être qu'il est sur un autre annuaure. Lorsqu'on recherche un forum public existant, il faut sélectionner l'annuaire sur lequel on veut chercher. C'est une action supplémentaire, qui est temporaire, nous allons revenir à la normale ensuite.
+Si vous ne trouvez pas le forum public que vous cherchez, c'est peut être qu'il est sur un autre annuaire. Lorsqu'on recherche un forum public existant, il faut sélectionner l'annuaire sur lequel on veut chercher. C'est une action supplémentaire, qui est temporaire, nous allons revenir à la normale ensuite.
 
 ![Screen Shot 2022-09-26 at 11 34 52](https://user-images.githubusercontent.com/911434/192244409-7cd63df4-58ed-4ac9-947e-ca0022ccde75.png)
 
