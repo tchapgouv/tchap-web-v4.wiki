@@ -1,6 +1,6 @@
 ## 💫 Tchap Web sort sa version 4, avec une nouvelle interface et des fonctionnalités à venir !
 
-Après une phase de béta-test de deux mois, le mercredi 13 décembre 2022 à partir de 16h, tout le monde aura accès à la nouvelle version de Tchap Web.
+Après une phase de béta-test de deux mois, le mercredi 14 décembre 2022 à partir de 16h, tout le monde aura accès à la nouvelle version de Tchap Web.
 
 Merci à tous nos béta-testeurs pour les riches retours d'expérience qu'ils nous ont partagés.
 
@@ -41,12 +41,14 @@ Vous pouvez également parcourir [la liste des tickets ouverts](https://github.c
 Merci à toutes et tous pour vos contributions, nous avons hâte de connaître vos retours 🙌
 
 ## Problèmes connus de Tchap Web v4
-Dernière version : 13 décembre 2022 - Version 4.1.3
+Dernière version : 14 décembre 2022 - Version 4.1.4
 
 ### Utilisateurs externes
 Les utilisateurs externes, qui n'ont pas accès à certaines fonctionnalités, vont voir beaucoup de fonctionnalités qui ne marchent pas, et c'est normal. Ils verront des messages d'erreur leur disant qu'ils n'ont pas le droit d'exécuter certaines actions.
 
 Dans le futur, nous allons enlever les boutons correspondants aux fonctionnalités auxquelles ils n'ont pas accès, ce qui rendra l'interface plus compréhensible.
+
+N'hésitez à faire des retours si des fonctionnalités qui ne marchent pas sont bloquantes : support@tchap.beta.gouv.fr.
 
 ### Déchiffrer ses messages
 Lorsque vous avez des messages chiffrés sur Tchap Web dont vous ne pouvez pas voir le contenu, vous pouvez obtenir les clés Tchap de vos autres sessions existantes, sur Android ou iPhone. 
