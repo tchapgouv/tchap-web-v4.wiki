@@ -1,4 +1,4 @@
-### Mise à jour de Element-web dans Tchap
+### Upgrade Element-web in Tchap
 
 When merging Element-web, at least three components are updated : 
 
@@ -6,7 +6,7 @@ When merging Element-web, at least three components are updated :
 - matrix-react-sdk : https://github.com/matrix-org/matrix-react-sdk/releases
 - matrix-js-sdk : https://github.com/matrix-org/matrix-js-sdk/releases
 
-Before going to the merge operation, it is important to inspect the release notes of those components in order to list which impacts can be expected : 
+Before going to the upgrade operation, it is important to inspect the release notes of those components in order to list which impacts can be expected : 
 
 - UX impacts :
     - new feature that will be deployed to users
@@ -20,15 +20,13 @@ Before going to the merge operation, it is important to inspect the release note
 
 <aside>
 🔑 This study might help us choose which element-web version we want to migrate to.
-
 </aside>
 
 <aside>
-💡 Element developers might also have good inputs on the matter.
-
+💡 Element Developers might also have good inputs on the matter.
 </aside>
 
-Olivier : ce sont mes notes du dernier “merge” de element web 1.11.9-rc.2 dans tchap web v4
+The procedure below describes a merge of element web 1.11.9-rc.2
 
 ```yaml
 ## Add element remote repository if you don’t have it
