@@ -1,27 +1,6 @@
 # Tchap specifics
 
-
-
-### Modifications
-[Element Theming](https://github.com/vector-im/element-web/blob/develop/docs/theming.md)
-[Element config](https://github.com/vector-im/element-web/blob/develop/docs/config.md)
-* Theme et UI
-  * Config: brand & branding
-  * Config: default_theme
-  * Config: embeddedPages ?
-  * Config: disable_custom_urls
-* Auth
-  * Config: default_server_config définition du HS et IS de base
-  * 
-
-### README
-- alias links
-- patch 
-- customisation
-- nvm
-
-
-### Release Process
+## Release Process
 If we want a new release , let's take the new release of : 4.0.0_1.11.5
 where : 
 - 4.0.0 is the version for tchap-web-v4
