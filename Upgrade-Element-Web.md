@@ -30,7 +30,7 @@ The procedure below describes a merge of element web 1.11.9-rc.2
 
 ```yaml
 ## Add element remote repository if you don’t have it
-git remote add element git@github.com:vector-im/element-web.git --no-tags
+git remote add element https://github.com/vector-im/element-web.git --no-tags
 
 ## Fetch specific tag from element repository
 git fetch element tag v1.11.9-rc.2
