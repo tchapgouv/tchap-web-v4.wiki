@@ -1,6 +1,6 @@
 ## To launch tchap-web-v4 the first time
 
-1. ./scripts/layered.with.version.sh (if not the first time yarn install is enough)
+1. ./scripts/install-yarn-linked-repositories.sh (if will remove linked repository and reinstall them. yarn install is enough if you already have those repo locally)
 
 2. yarn patch-make > which is equivalent to ./tchap-web-v4/scripts/[layered.with.version.sh](http://layered.with.version.sh/) (to link the patches)
 
