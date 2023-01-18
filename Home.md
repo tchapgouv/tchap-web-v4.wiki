@@ -6,15 +6,17 @@ where :
 - 4.0.0 is the version for tchap-web-v4
 - 1.11.5 is the version for element-web
 
-1.  Change package.json
+1.  Create a branche named bump-to-4.0.0_1.11.5 
+1.1 update package.json
 ```
 "version": "3.9.9_1.10.3" => "version": "4.0.0_1.11.5"
 ```
-2. Generate the yarn.lock
+1.2. Generate the yarn.lock
 ```
 yarn install
 ``` 
 3. Commit your changes with the message "Bump to 4.0.0_1.11.5"
+3.1 Open a PR and have it validated
 4. Create a new tag from `develop_tchap` and push it to the repo (add the prefix `tchap-`)
 ```
 git tag tchap-4.0.0_1.11.5
