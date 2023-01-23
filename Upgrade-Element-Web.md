@@ -87,8 +87,11 @@ git commit -m 'explain your changes here'
 git push origin upgrade/element-web-v1.11.9-rc.2
 # Create a pull request to merge your branch into element-rebase. (Dont squash element commits: we want to preserve the git history)test the review app
 
-# When you PR is approved, you can squash your commits; only your merged commits not the element commits.
+# When you PR is approved, ( EDIT: you can squash your commits -> this is not possible, because squashing commits means rewriting history, we do not allow this in tchap web); only your merged commits not the element commits.
 # merge in develop
+
+# name merge commit like this
+name : Bump to 4.1.5_1.11.17 (element-web upgrade)
 
 # When PR was merged you should add a tag on the commit to checkout easily this merge in the future if necessary.
 git tag tchap-4.0.3_1.11.9-rc.2
