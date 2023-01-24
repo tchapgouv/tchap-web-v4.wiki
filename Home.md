@@ -28,7 +28,7 @@ DO NOT CREATE RELEASE BY HAND. The CI should create the release : https://github
 
 6. For the next steps, go see the wiki in the infra repo.
 
-### Create patch
+## Create patch
 Create a patch of matrix-react-sdk for a new feature :
 ```
 patch-package --patch-dir patches/myfeature --include path/to/react-sdk/files/modified matrix-react-sdk
