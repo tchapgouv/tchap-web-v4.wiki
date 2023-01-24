@@ -91,6 +91,7 @@ prenom1.nom1@beta.gouv.fr,prenom2.nom2@beta.gouv.fr,prenom3.nom3@beta.gouv.fr
 Comme mentionné sur https://tchap.beta.gouv.fr/faq#tcq02_008, Tchap Web nécessite obligatoirement l'utilisation des cookies pour fonctionner.
 - Sur Firefox : il faut autoriser les `Cookies de pistage intersites`
 Voici un exemple de configuration permettant l'usage de Tchap
+
 ![image](https://user-images.githubusercontent.com/3725676/214269289-80a4b5bf-03e9-4fcd-b40b-e3d75cc9f547.png)
 
 
