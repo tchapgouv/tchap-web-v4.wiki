@@ -4,7 +4,7 @@ Celles-ci permettent d'installer Tchap directement sur ordinateur comme une appl
 
 # Les avantages
 - Tchap se lance au démarrage de l'ordinateur comme une application desktop
-- ne pas louper de notifications lorsque le browser n'est pas allumé
+- ne pas louper de notifications lorsque le navigateur n'est pas allumé
 
 # Comment installer Tchap sur ordinateur
 
