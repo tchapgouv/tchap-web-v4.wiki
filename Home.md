@@ -24,6 +24,9 @@ git tag tchap-4.0.0_1.11.5
 git push origin tchap-4.0.0_1.11.5
 ```
 
+Optionnaly add a welcome message to for users (user notice)
+see : https://github.com/vector-im/element-web/blob/develop/docs/config.md#customisation--branding
+
 DO NOT CREATE RELEASE BY HAND. The CI should create the release : https://github.com/tchapgouv/tchap-web-v4/releases/tag/tchap-4.0.0_1.11.5 with all assets.
 
 6. For the next steps, go see the wiki in the infra repo.
