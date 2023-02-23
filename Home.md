@@ -1,27 +1,27 @@
 # Tchap specifics
 
 ## Release Process
-If we want a new release , let's take the new release of : 4.0.0_1.11.5
+If we want a new release , let's take the new release of : 4.0.0-1.11.5
 where : 
 - 4.0.0 is the version for tchap-web-v4
 - 1.11.5 is the version for element-web
 
-1.  Create a branche named bump-to-4.0.0_1.11.5 
+1.  Create a branche named bump-to-4.0.0-1.11.5 
 2. update package.json
 
 ```
-"version": "3.9.9_1.10.3" => "version": "4.0.0_1.11.5"
+"version": "3.9.9_1.10.3" => "version": "4.0.0-1.11.5"
 ```
 3. Generate the yarn.lock
 ```
 yarn install
 ``` 
-3. Commit your changes with the message "Bump to 4.0.0_1.11.5"
+3. Commit your changes with the message "Bump to 4.0.0-1.11.5"
 4. Open a PR and have it validated
 5. Create a new tag from `develop_tchap` and push it to the repo (add the prefix `tchap-`)
 ```
-git tag tchap-4.0.0_1.11.5
-git push origin tchap-4.0.0_1.11.5
+git tag tchap-4.0.0-1.11.5
+git push origin tchap-4.0.0-1.11.5
 ```
 
 6. Optionnaly add a welcome message to for users (user notice)
@@ -36,7 +36,7 @@ You need to edit these entries in the config.json:
     }
 ```
 
-DO NOT CREATE RELEASE BY HAND. The CI should create the release : https://github.com/tchapgouv/tchap-web-v4/releases/tag/tchap-4.0.0_1.11.5 with all assets.
+DO NOT CREATE RELEASE BY HAND. The CI should create the release : https://github.com/tchapgouv/tchap-web-v4/releases/tag/tchap-4.0.0-1.11.5 with all assets.
 
 7. For the next steps, go see the wiki in the infra repo.
 
