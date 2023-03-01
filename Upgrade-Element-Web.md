@@ -9,9 +9,8 @@ When merging Element-web, at least three components are updated :
 Before going to the upgrade operation, it is important to inspect the release notes of those components in order to list which impacts can be expected : 
 
 - UX impacts :
-    - new feature that will be deployed to users
-    - feature changes that should be explained to users
-    - features that we don’t want to deploy. In this case, additionnel tchap customisations may apply
+    - **new feature** that will be deployed to users
+    - **warnings** feature changes that should be explained to users, features that we don’t want to deploy. In this case, additionnel tchap customisations may apply
 - Technical impacts :
     - tchap patch that can be removed
     - tchap patch can be broken
