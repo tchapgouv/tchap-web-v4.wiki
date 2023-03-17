@@ -101,8 +101,8 @@ name : Bump to 4.1.5_1.11.17 (element-web upgrade)
 git tag tchap-4.0.3_1.11.9-rc.2
 ```
 
-## testings
+## Testing the new upgrade
 
-Two scopes must be tested : 
-- core features
+Two scopes must be tested in priority
+- core features of Tchap
 - testing new features, code impacted
