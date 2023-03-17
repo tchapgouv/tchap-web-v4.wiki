@@ -1,6 +1,6 @@
-### Upgrade Element-web in Tchap
+# Upgrade Element-web in Tchap
 
-#### technical study
+## technical study
 
 When merging Element-web, at least three components are updated : 
 
@@ -28,7 +28,7 @@ Before going to the upgrade operation, it is important to inspect the release no
 </aside>
 
 
-#### code upgrade
+## code upgrade
 
 The procedure below describes a merge of element web 1.11.9-rc.2
 
@@ -101,4 +101,8 @@ name : Bump to 4.1.5_1.11.17 (element-web upgrade)
 git tag tchap-4.0.3_1.11.9-rc.2
 ```
 
-#### testing
+## testings
+
+Two scopes must be tested : 
+- core features
+- testing new features, code impacted
