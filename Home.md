@@ -24,7 +24,10 @@ git tag tchap-4.1.6-1.11.17
 git push origin tchap-4.1.6-1.11.17
 ```
 
-6. Optionnaly add a welcome message to for users (user notice)
+6. Verify that the feature flags are correctly configured for your needs in config.json.
+In particulier pour the cross-signing: `tchap_activate_cross_signing_and_secure_storage` and `tchap_disable_cross_signing_setup_toast`.
+
+7. Optionnaly add a welcome message to for users (user notice)
 see : https://github.com/vector-im/element-web/blob/develop/docs/config.md#customisation--branding
 You need to edit these entries in the config.json:
 ```
