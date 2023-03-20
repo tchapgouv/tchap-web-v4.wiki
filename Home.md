@@ -25,7 +25,7 @@ git push origin tchap-4.1.6-1.11.17
 ```
 
 6. Verify that feature flags are correctly configured for your needs in config.json.
-In particular related to the cross-signing features: `tchap_activate_cross_signing_and_secure_storage` and `tchap_disable_cross_signing_setup_toast`.
+In particular related to cross-signing features: `tchap_activate_cross_signing_and_secure_storage` and `tchap_disable_cross_signing_setup_toast`.
 
 7. Optionnaly add a welcome message to for users (user notice)
 see : https://github.com/vector-im/element-web/blob/develop/docs/config.md#customisation--branding
