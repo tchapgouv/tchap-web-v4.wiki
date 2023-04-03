@@ -65,29 +65,18 @@ yarn unlink matrix-react-sdk
 yarn unlink matrix-js-sdk
 yarn install --force
 
+## merge patches with dedicated script
+bash ./scripts/tchap/merge-patches.sh merge
 
-##
-#in case of conflicts with patch recreate it "yarn patch-make <patch-name>"
+## fix patches with dedicated script
+bash ./scripts/tchap/merge-patches.sh continue
 
-git stash -u (stash only your modification, not the merge modifications)
-git merge --continue
- 
-git merge v1.11.9-rc.2 -m "Merge vector-im/element-web v1.11.9-rc.2 into element-web"
 
-## Apply your changes and add them
-git checkout stash -- .
-git add .
-git commit -m 'explain your changes here'
 
-# you should reach this kind of history : 
-<element commit>
-<element commit>
-<element commit>
-<element commit>
-<Merge vector-im/element-web v1.11.9-rc.2 into element-web>
-<explain your changes here>
+//todo
 
-##push the branch 
+
+## push the branch 
 git push origin upgrade/element-web-v1.11.9-rc.2
 # Create a pull request to merge your branch into element-rebase. (Dont squash element commits: we want to preserve the git history)test the review app
 
