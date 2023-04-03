@@ -74,6 +74,7 @@ bash ./scripts/tchap/merge-patches.sh continue
 
 ## Once all patches haven been migrated, reactivate patch-apply and build the app, run the test
 `        "postinstall": "./scripts/tchap/apply_patches.sh"`
+yarn patches-reapply
 yarn test
 
 ## push the branch 
