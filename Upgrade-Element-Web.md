@@ -72,9 +72,9 @@ bash ./scripts/tchap/merge-patches.sh merge
 bash ./scripts/tchap/merge-patches.sh continue
 
 
-
-//todo
-
+## Once all patches haven been migrated, reactivate patch-apply and build the app, run the test
+`        "postinstall": "./scripts/tchap/apply_patches.sh"`
+yarn test
 
 ## push the branch 
 git push origin upgrade/element-web-v1.11.9-rc.2
