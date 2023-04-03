@@ -46,25 +46,25 @@ git checkout origin/develop_tchap -b upgrade/element-web-v1.11.9-rc.2
 git merge v1.11.9-rc.2
 
 --
-## resolve conflicts 
-
+## resolving conflicts 
 # This part is a bit touchy, the idea is to merge in two commits :
-# - 1) first the none conflicts files
-# - 2) then conflicted and fix build files
-# We do it with stashing the modification in 2) 
+# - 1) first merge all files with their conflicts
+# - 2) create PRs to resolve all conflicts in files and patches
+##
 
-# Please RESOLVE conflicts or/and FIX build issue then stash to apply them later.
+## Add all files to merge commit with their
+//todo add git command
 
-<resolve conflicts>
-#execute automatic tests
-yarn test
+## create a PR to solve conflicts 
+//todo add fit command upgrade/element-web-v1.11.9-rc.2-conflicts-solved
 
-# execute manual tests, when conflicts are resolved you can go on
-
-##if using yarn links, unlink the repo to test if the patch are in conflicts
+# resolve conflicts in package.json first and regenerate node_modules
+# remove "postinstall" script in package.json to not apply patches
+`        "postinstall": "",`
 yarn unlink matrix-react-sdk
 yarn unlink matrix-js-sdk
 yarn install --force
+
 
 ##
 #in case of conflicts with patch recreate it "yarn patch-make <patch-name>"
