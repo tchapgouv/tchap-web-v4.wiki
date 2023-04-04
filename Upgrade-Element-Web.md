@@ -40,6 +40,7 @@ git remote add element https://github.com/vector-im/element-web.git --no-tags
 git fetch element tag v1.11.9-rc.2
 
 ## Create a new branch from tchap_develop 
+## todo this command does not checkout the branch
 git checkout origin/develop_tchap -b upgrade/element-web-v1.11.9-rc.2
 
 ## Merge the last element-web release in Tchap-web
