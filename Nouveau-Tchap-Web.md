@@ -6,42 +6,9 @@ Merci à tous nos beta-testeurs pour les riches retours d'expérience qu'ils nou
 
 ## Quoi de neuf sur Tchap web ? 
 
-### Une nouvelle interface épurée et intuitive
-
-* Nouvelles couleurs
-* Mise à disposition d'un mode sombre
-
-![Capture d’écran 2022-10-11 à 17 04 01](https://user-images.githubusercontent.com/45665538/195139130-de622efb-113b-45ae-b215-e77638a3e673.png)
-
-![Capture d’écran 2022-10-11 à 18 00 10](https://user-images.githubusercontent.com/45665538/195141993-93430724-b10a-41be-a741-66b60e6f2cd5.png)
-
-
-
-### Nouvelle organisation des messages
-
-* Présentation des messages sous forme de bulles (modifiable dans les paramètres)
-* Un panel étendu de réactions par emojis 
-
-
-![Capture d’écran 2022-10-11 à 17 58 25](https://user-images.githubusercontent.com/45665538/195141564-97097f55-59c9-408b-b25e-bb6f1c6cbe5b.png)
-
-
-## Comment y accéder ?
-
-Tous les utilisateurs de Tchap Web sont automatiquement migrés sur la nouvelle version. Cette migration est transparente et ne provoque normalement pas de déconnexion.
-
-[https://www.tchap.gouv.fr](https://www.tchap.gouv.fr/)
-
-Cette version contient encore quelques petites irrégularités dont voici une liste. Cette liste est régulièrement mise à jour au fur et à mesure de l'élimination des problèmes.
-
-Pour toute difficulté, vous pouvez nous contacter par mail à support@tchap.beta.gouv.fr. 
-
-Vous pouvez également parcourir [la liste des tickets ouverts](https://github.com/tchapgouv/tchap-web-v4/issues/) afin de connaitre l'avancé du traitement des anomalies.
-
-Merci à toutes et tous pour vos contributions, nous avons hâte de connaître vos retours 🙌
 
 ## Problèmes connus de Tchap Web v4
-Dernière version : 14 décembre 2022 - Version 4.1.4
+Dernière version : 21 avril 2023 - Version 4.3
 
 ### Utilisateurs externes
 Les utilisateurs externes, qui n'ont pas accès à certaines fonctionnalités, vont voir beaucoup de fonctionnalités qui ne leur paraitront ne pas fonctionner. cette situation est normale. Des messages d'erreur les avertirons en leur indiquant qu'ils n'ont pas le droit d'exécuter certaines actions.
@@ -50,8 +17,6 @@ Dans le futur, nous allons enlever les boutons correspondants aux fonctionnalit�
 
 N'hésitez à faire des retours si des fonctionnalités qui ne marchent pas sont bloquantes : support@tchap.beta.gouv.fr.
 
-### Déchiffrer ses messages
-Lorsque vous avez des messages chiffrés sur Tchap Web dont vous ne pouvez pas voir le contenu, vous pouvez obtenir les clés Tchap de vos autres sessions existantes, sur Android ou iPhone. 
 
 
 ### Vos interlocuteurs n'arrivent pas à lire vos messages (ils sont encryptés)
@@ -63,10 +28,6 @@ Le problème est souvent résolu en rechargeant la page (Ctrl+Shift+R). Si ce n'
 
 ### Vous n'arrivez pas à lire les messages d'un de vos contacts
 Les messages d'un de vos contacts sont encryptés. Il se peut que cet utilisateur se retrouve dans le bug décrit ci-dessus. Envoyez lui les recommandations ci-dessus afin de débloquer la situation.
-
-### Les notifications de bureau ont disparu
-Les notifications sonores et visuelles dans le coin de l'écran ont disparu pour certains de nos utilisateurs. 
-Suivi du problème : https://github.com/tchapgouv/tchap-web-v4/issues/267
 
 ### Pas de partage de salon par lien 
 Le partage de salon privé depuis un lien n'est pas activable pour le moment. Les liens créés sur l'ancienne version sont toujours actifs.
@@ -86,14 +47,6 @@ Il est possible d'inviter en masse en copiant et collant une liste d'emails sép
 prenom1.nom1@beta.gouv.fr,prenom2.nom2@beta.gouv.fr,prenom3.nom3@beta.gouv.fr
 
 <img width="727" alt="Screenshot 2022-10-21 at 18 08 33" src="https://user-images.githubusercontent.com/3725676/197240900-95adcfc0-9574-434e-90e2-fbee193f014e.png">
-
-### Cookies autorisés
-Comme mentionné sur https://tchap.beta.gouv.fr/faq#tcq02_008, Tchap Web nécessite obligatoirement l'utilisation des cookies pour fonctionner.
-- Sur Firefox : il faut autoriser les `Cookies de pistage intersites`
-
-Voici un exemple de configuration permettant l'usage de Tchap :
-
-![image](https://user-images.githubusercontent.com/3725676/214269289-80a4b5bf-03e9-4fcd-b40b-e3d75cc9f547.png)
 
 
 
