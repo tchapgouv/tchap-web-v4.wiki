@@ -43,6 +43,8 @@ DO NOT CREATE RELEASE BY HAND. The CI should create the release : https://github
 
 7. For the next steps, go see the [wiki](https://github.com/tchapgouv/tchap-infra/wiki/Deploy-tchap-web-on-webserver) in the infra repo.
 
+8. Finally update the product version tracker : https://www.notion.so/mercurial-timer-ec4/Suivi-des-versions-74129464bc194d398ebe0d5bdbd92dfb?pvs=4
+
 ## Create patch
 
 See this [readme](https://github.com/tchapgouv/tchap-web-v4/blob/develop_tchap/patches/README.md)
