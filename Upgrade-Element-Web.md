@@ -64,8 +64,7 @@ yarn unlink matrix-react-sdk
 yarn unlink matrix-js-sdk
 yarn install
 
-#note : yarn install will fail because of postinstall scripts but the yarn.lock will be created
-
+## note : yarn install will fail because of postinstall scripts but the yarn.lock will be created
 ## Next we want to migrate tchap patches
 
 ## merge patches with dedicated script
@@ -74,6 +73,7 @@ bash ./scripts/tchap/merge-patches.sh merge
 ## fix patches with dedicated script
 bash ./scripts/tchap/merge-patches.sh continue
 
+For more information visit [patches/README.md](https://github.com/tchapgouv/tchap-web-v4/blob/develop_tchap/patches/README.md)
 
 ## Once all patches haven been migrated, reactivate patch-apply and build the app, run the test
 yarn patches-reapply
