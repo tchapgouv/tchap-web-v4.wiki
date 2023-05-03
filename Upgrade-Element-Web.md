@@ -46,11 +46,9 @@ git checkout origin/develop_tchap -b upgrade/element-web-v1.11.30
 git merge v1.11.30
 
 --
-## resolving conflicts 
-# This part is a bit touchy, the idea is to merge in two commits :
-# - 1) first merge all files with their conflicts
-# - 2) create PRs to resolve all conflicts in files and patches
-##
+## If you have conflicts, fix them in a separate branch
+CONFLICT (content): ....
+
 
 ## Add all files to merge commit with their
 //todo add git command
