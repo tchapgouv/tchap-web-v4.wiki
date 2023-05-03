@@ -62,7 +62,11 @@ git checkout upgrade/element-web-v1.11.30 -b upgrade/element-web-v1.11.30_fix_co
 # if needed you unlink the matrix-react-sdk and matrix-js-sdk
 yarn unlink matrix-react-sdk
 yarn unlink matrix-js-sdk
-yarn install --ignore-scripts
+yarn install
+
+#note : yarn install will fail because of postinstall scripts but the yarn.lock will be created
+
+## Create a PR to merge your conflicts into the upgrade branch upgrade/element-web-v1.11.30
 
 ## Next we want to migrate tchap patches
 
