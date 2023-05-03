@@ -66,8 +66,6 @@ yarn install
 
 #note : yarn install will fail because of postinstall scripts but the yarn.lock will be created
 
-## Create a PR to merge your conflicts into the upgrade branch upgrade/element-web-v1.11.30
-
 ## Next we want to migrate tchap patches
 
 ## merge patches with dedicated script
@@ -78,13 +76,13 @@ bash ./scripts/tchap/merge-patches.sh continue
 
 
 ## Once all patches haven been migrated, reactivate patch-apply and build the app, run the test
-`        "postinstall": "./scripts/tchap/apply_patches.sh"`
 yarn patches-reapply
 yarn test
+yarn cypress run 
 
 ## push the branch 
-git push origin upgrade/element-web-v1.11.30
-# Create a pull request to merge your branch into element-rebase. (Dont squash element commits: we want to preserve the git history)test the review app
+## Create a PR to merge your conflicts into the upgrade branch upgrade/element-web-v1.11.30
+
 
 # When you PR is approved, ( EDIT: you can squash your commits -> this is not possible, because squashing commits means rewriting history, we do not allow this in tchap web); only your merged commits not the element commits.
 # merge in develop
