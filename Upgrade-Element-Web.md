@@ -50,18 +50,21 @@ git merge v1.11.30
 CONFLICT (content): ....
 
 
-## Add all files to merge commit with their
-//todo add git command
+## Add all files to merge commit with their conflicts and create a PR with the conflicts
+git add .
+git merge --continue
+git push origin upgrade/element-web-v1.11.30
 
-## create a PR to solve conflicts 
-//todo add fit command upgrade/element-web-v1.11.30-conflicts-solved
+## create a separate PR to solve conflicts 
+git checkout upgrade/element-web-v1.11.30 -b upgrade/element-web-v1.11.30_fix_conflicts
 
-# resolve conflicts in package.json first and regenerate node_modules
-# remove "postinstall" script in package.json to not apply patches
-`        "postinstall": "",`
+# resolve conflicts in package.json first and refresh yarn.lock
+# if needed you unlink the matrix-react-sdk and matrix-js-sdk
 yarn unlink matrix-react-sdk
 yarn unlink matrix-js-sdk
-yarn install --force
+yarn install --ignore-scripts
+
+## Next we want to migrate tchap patches
 
 ## merge patches with dedicated script
 bash ./scripts/tchap/merge-patches.sh merge
