@@ -30,21 +30,20 @@ Before going to the upgrade operation, it is important to inspect the release no
 
 ## code upgrade
 
-The procedure below describes a merge of element web 1.11.9-rc.2
+The procedure below describes a merge of element web 1.11.30
 
 ```yaml
 ## Add element remote repository if you don’t have it
 git remote add element https://github.com/vector-im/element-web.git --no-tags
 
 ## Fetch specific tag from element repository
-git fetch element tag v1.11.9-rc.2
+git fetch element tag v1.11.30
 
 ## Create a new branch from tchap_develop 
-## todo this command does not checkout the branch
-git checkout origin/develop_tchap -b upgrade/element-web-v1.11.9-rc.2
+git checkout origin/develop_tchap -b upgrade/element-web-v1.11.30
 
 ## Merge the last element-web release in Tchap-web
-git merge v1.11.9-rc.2
+git merge v1.11.30
 
 --
 ## resolving conflicts 
@@ -57,7 +56,7 @@ git merge v1.11.9-rc.2
 //todo add git command
 
 ## create a PR to solve conflicts 
-//todo add fit command upgrade/element-web-v1.11.9-rc.2-conflicts-solved
+//todo add fit command upgrade/element-web-v1.11.30-conflicts-solved
 
 # resolve conflicts in package.json first and regenerate node_modules
 # remove "postinstall" script in package.json to not apply patches
@@ -79,17 +78,17 @@ yarn patches-reapply
 yarn test
 
 ## push the branch 
-git push origin upgrade/element-web-v1.11.9-rc.2
+git push origin upgrade/element-web-v1.11.30
 # Create a pull request to merge your branch into element-rebase. (Dont squash element commits: we want to preserve the git history)test the review app
 
 # When you PR is approved, ( EDIT: you can squash your commits -> this is not possible, because squashing commits means rewriting history, we do not allow this in tchap web); only your merged commits not the element commits.
 # merge in develop
 
 # name merge commit like this
-name : Bump to 4.1.5_1.11.17 (element-web upgrade)
+name : Bump to 4.3.2_1.11.30 (element-web upgrade)
 
 # When PR was merged you should add a tag on the commit to checkout easily this merge in the future if necessary.
-git tag tchap-4.0.3_1.11.9-rc.2
+git tag tchap-4.3.2_1.11.30
 ```
 
 ## Testing the new upgrade
