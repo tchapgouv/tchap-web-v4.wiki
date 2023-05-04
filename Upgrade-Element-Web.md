@@ -91,7 +91,7 @@ name : upgrade element 1.11.30 fix conflicts and upgrade patches
 ## have it reviewed
 ## merge it (don't squash, we want element history) into develop_tchap
 # name merge commit like this
-name : Bump to 4.3.2_1.11.30 (element-web upgrade)
+name : upgrade element 1.11.30
 
 # When PR was merged you should add a tag on the commit to checkout easily this merge in the future if necessary.
 git tag tchap-4.3.2_1.11.30
