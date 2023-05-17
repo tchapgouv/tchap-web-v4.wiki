@@ -6,7 +6,8 @@ where :
 - 4.1.6 is the version for tchap-web-v4
 - 1.11.17 is the version for element-web
 
-1.  Create a branch named `bump-to-4.1.6-1.11.17`
+1.  Create a branch named "bump-to-4.1.6-1.11.17"
+
 ```git checkout -b bump-to-4.1.6-1.11.17```
 
 2. update package.json
