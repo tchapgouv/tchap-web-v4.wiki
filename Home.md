@@ -1,30 +1,30 @@
 # Tchap specifics
 
 ## Release Process
-If we want a new release , let's take the new release of : 4.1.6-1.11.17
+If we want a new release , let's take the new release of : 4.3.3+1.11.30
 where : 
 - 4.1.6 is the version for tchap-web-v4
 - 1.11.17 is the version for element-web
 
-1.  Create a branch named "bump-to-4.1.6-1.11.17"
+1.  Create a branch named "bump-to-4.3.3+1.11.30"
 
-```git checkout origin/develop_tchap -b bump-to-4.1.6-1.11.17```
+```git checkout origin/develop_tchap -b bump-to-4.3.3+1.11.30```
 
 2. update package.json
 
 ```
-"version": "4.1.5-1.11.17" => "version": "4.1.6-1.11.17"
+"version": "4.1.5-1.11.17" => "version": "4.3.3+1.11.30"
 ```
 3. Generate the yarn.lock
 ```
 yarn install
 ``` 
-3. Commit your changes with the message "Bump to 4.1.6-1.11.17"
+3. Commit your changes with the message "Bump to 4.3.3+1.11.30"
 4. Open a PR and have it validated
 5. Create a new tag from `develop_tchap` and push it to the repo (add the prefix `tchap-`)
 ```
-git tag tchap-4.1.6-1.11.17
-git push origin tchap-4.1.6-1.11.17
+git tag tchap-4.3.3+1.11.30
+git push origin tchap-4.3.3+1.11.30
 ```
 
 6. Verify that feature flags are correctly configured for your needs in config.json.
