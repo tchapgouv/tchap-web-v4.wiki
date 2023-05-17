@@ -12,9 +12,15 @@ where :
 
 2. update package.json
 
+
 ```
 "version": "4.1.5-1.11.17" => "version": "4.3.3+1.11.30"
 ```
+or run (BN : this command erase metadata "+1.11.30")
+```
+npm version patch --no-commit-hooks --no-git-tag-version
+```
+
 3. Generate the yarn.lock
 ```
 yarn install
