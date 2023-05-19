@@ -1,33 +1,28 @@
 # Tchap specifics
 
 ## Release Process
-If we want a new release , let's take the new release of : 4.3.3+1.11.30
+If we want a new release , let's take the new release of : 4.3.3
 where : 
 - 4.1.6 is the version for tchap-web-v4
-- 1.11.17 is the version for element-web
+- 1.11.30 is the version for element-web
 
-1.  Create a branch named "bump-to-4.3.3+1.11.30"
+1.  Create a branch named "bump-to-4.3.3"
 
-```git checkout origin/develop_tchap -b bump-to-4.3.3+1.11.30```
+```git checkout origin/develop_tchap -b bump-to-4.3.3```
 
 2. update package.json
 
-
 ```
-"version": "4.1.5-1.11.17" => "version": "4.3.3+1.11.30"
-```
-or run (BN : this command erase metadata "+1.11.30")
-```
-npm version patch --no-commit-hooks --no-git-tag-version
+npm version 4.3.3 --no-commit-hooks --no-git-tag-version
 ```
 
 3. Generate the yarn.lock
 ```
 yarn install
 ``` 
-3. Commit your changes with the message "Bump to 4.3.3+1.11.30"
+3. Commit your changes with the message "Bump to 4.3.3"
 ```
-git commit -m "Bump to 4.3.3+1.11.30"
+git commit -m "Bump to 4.3.3"
 ```
 4. Open a PR and have it validated
 5. Create a new tag from `develop_tchap` and push it to the repo (add the prefix `tchap-`)
