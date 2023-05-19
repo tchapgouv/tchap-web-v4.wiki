@@ -85,10 +85,11 @@ yarn cypress run
 ## When you PR is approved, you can squash your commits and name it like this : 
 name : upgrade element 1.11.30 fix conflicts and upgrade patches
 
-##update element version in package json
-```
-    "version-element-web": "1.11.30"
-```
+##update element version in package.json
+..
+"version-element-web": "1.11.30"
+..
+
 ## create a PR for the branch upgrade/element-web-v1.11.30
 ## check that the package version is correct
 ## have it reviewed
