@@ -59,6 +59,8 @@ git push origin HEAD
 git checkout upgrade/element-web-v1.11.30 -b upgrade/element-web-v1.11.30_fix_conflicts
 
 # resolve conflicts in package.json first and refresh yarn.lock
+``package.json``
+
 # if needed you unlink the matrix-react-sdk and matrix-js-sdk
 yarn unlink matrix-react-sdk
 yarn unlink matrix-js-sdk
