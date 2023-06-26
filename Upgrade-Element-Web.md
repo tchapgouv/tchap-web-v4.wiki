@@ -53,7 +53,7 @@ CONFLICT (content): ....
 ## Add all files to merge commit with their conflicts and create a PR with the conflicts
 git add .
 git merge --continue
-git push origin upgrade/element-web-v1.11.30
+git push origin HEAD
 
 ## create a separate PR to solve conflicts 
 git checkout upgrade/element-web-v1.11.30 -b upgrade/element-web-v1.11.30_fix_conflicts
