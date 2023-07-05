@@ -8,7 +8,7 @@ where :
 
 1.  Create a branch named "bump-to-4.3.3"
 
-```git checkout origin/develop_tchap -b bump-to-4.3.3```
+```git checkout -b bump-to-4.3.3 develop_tchap ```
 
 2. update package.json
 
