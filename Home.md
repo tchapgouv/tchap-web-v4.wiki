@@ -22,7 +22,7 @@ yarn install
 ``` 
 3. Commit your changes with the message "Bump to 4.3.3"
 ```
-git commit -m "Bump to 4.3.3"
+git add . && git commit -m "Bump to 4.3.3"
 ```
 4. Open a PR and have it validated
 5. Create a new tag from `develop_tchap` and push it to the repo (add the prefix `tchap-`)
