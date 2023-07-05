@@ -3,8 +3,7 @@
 ## Release Process
 If we want a new release , let's take the new release of : 4.3.3
 where : 
-- 4.1.6 is the version for tchap-web-v4
-- 1.11.30 is the version for element-web
+- 4.3.3 is the version for tchap-web-v4
 
 1.  Create a branch named "bump-to-4.3.3"
 
