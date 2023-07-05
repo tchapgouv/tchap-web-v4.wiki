@@ -27,8 +27,8 @@ git add . && git commit -m "Bump to 4.3.3"
 4. Open a PR and have it validated
 5. Create a new tag from `develop_tchap` and push it to the repo (add the prefix `tchap-`)
 ```
-git tag tchap-4.3.3+1.11.30
-git push origin tchap-4.3.3+1.11.30
+git tag tchap-4.3.3
+git push origin tchap-4.3.3
 ```
 
 6. Verify that feature flags are correctly configured for your needs in config.json.
