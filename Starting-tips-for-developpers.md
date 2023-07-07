@@ -1,10 +1,10 @@
 ## To launch tchap-web-v4 the first time
 
-1. ./scripts/install-yarn-linked-repositories.sh (if will remove linked repository and reinstall them. yarn install is enough if you already have those repo locally)
+1. ./scripts/tchap/install-yarn-linked-repositories.sh (if will remove linked repository and reinstall them. yarn install is enough if you already have those repo locally)
 
-2. yarn patch-make > which is equivalent to ./tchap-web-v4/scripts/install-yarn-linked-repositories.sh (to link the patches)
+2. EDIT not needed anymore : yarn patch-make > which is equivalent to ./tchap-web-v4/scripts/install-yarn-linked-repositories.sh (to link the patches)
 
-3. Create at the root of the repo a config.json file in which you add the content of config.prod.json.
+3. Create at the root of the repo a config.json file in which you add the content of config.dev.json.
 
 4. yarn start
 
