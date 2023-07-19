@@ -24,7 +24,8 @@ yarn install
 git add . && git commit -m "Bump to 4.3.3"
 git push --set-upstream origin bump-to-4.3.3
 ```
-4. Open a PR and have it validated
+4. Open a PR and have it validated, verify with the Review App that the application builds and run correctly
+
 5. Create a new tag from `develop_tchap` and push it to the repo (add the prefix `tchap-`)
 ```
 git tag tchap-4.3.3
