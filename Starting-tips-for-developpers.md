@@ -15,6 +15,8 @@ To modify the Element code, you can either choose to change an entire file, and 
 See readme here : https://github.com/tchapgouv/tchap-web-v4/blob/develop_tchap/patches/README.md
 
 ### A customisation
+EDIT : customisations now are deprecated on Element, do not use them anymore
+
 1. Create a new file (if possible with the same name and path as the original file in /yarn-linked-dependencies, except this time it will be located in /src)
 2. In customisations.json, add the new path for the original path, so that it is read instead of the original file.
 Ex:
