@@ -12,23 +12,7 @@ To modify the Element code, you can either choose to change an entire file, and 
 
 ### A patch
 
-In order to generate a patch:
-1. Edit the desired file in /yarn-linked-dependencies
-2. In file patches.json add the name of the patch, with a key name for it, like this:
-  "simplify-exchange-key-message": {
-    "package": "matrix-react-sdk",
-    "files": [
-      "src/components/views/dialogs/IncomingSasDialog.tsx",
-      // ... > there can be more than one file here
-    ]
-  },
- 
-3. Launch the command yarn patch-make
-
-#### NB: to delete a patch
-1. Remove the patch path in patches/patches.json
-2. Verify the diff in the patch file, ex. à patches/rename-exported-keys/matrix-react-sdk+3.58.0-rc.2.patch, to check that there is no regression or useless remaining code.
-3. Delete the patch folder (its name = the patch key) in /patches
+See readme here : https://github.com/tchapgouv/tchap-web-v4/blob/develop_tchap/patches/README.md
 
 ### A customisation
 1. Create a new file (if possible with the same name and path as the original file in /yarn-linked-dependencies, except this time it will be located in /src)
