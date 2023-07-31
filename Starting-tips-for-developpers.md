@@ -6,6 +6,13 @@
 
 3. yarn start
 
+## I18n
+
+Translation strings are managed in this file : https://github.com/tchapgouv/tchap-web-v4/blob/develop_tchap/src/tchap/i18n/strings/tchap_translations.json
+
+Note : when editing this file, you need to relaunch ```yarn start```
+
+
 ## To create a patch or a customization
 
 To modify the Element code, you can either choose to change an entire file, and if you do so, you will be doing a customisation, ou just part of a file, and that is a patch. Under is an explanation on how to use both.
