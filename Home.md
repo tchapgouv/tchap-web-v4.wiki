@@ -26,14 +26,14 @@ git push --set-upstream origin bump-to-4.3.3
 ```
 4. Open a PR and have it validated, verify with the Review App that the application builds and run correctly
 
-5. Create a new tag from `develop_tchap` and push it to the repo (add the prefix `tchap-`)
+5. Verify that feature flags are correctly configured for your needs in config.json.
+In particular related to "tchap-features"
+
+6. Create a new tag from `develop_tchap` and push it to the repo (add the prefix `tchap-`)
 ```
 git tag tchap-4.3.3
 git push origin tchap-4.3.3
 ```
-
-6. Verify that feature flags are correctly configured for your needs in config.json.
-In particular related to cross-signing features: `tchap_activate_cross_signing_and_secure_storage` and `tchap_disable_cross_signing_setup_toast`.
 
 7. Optionnaly add a welcome message to for users (user notice)
 see : https://github.com/vector-im/element-web/blob/develop/docs/config.md#customisation--branding
