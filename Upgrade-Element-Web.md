@@ -95,7 +95,7 @@ name : upgrade element 1.11.30 fix conflicts and upgrade patches
 ## create a PR for the branch upgrade/element-web-v1.11.30
 ## check that the package version is correct
 ## have it reviewed
-## merge it (don't squash, we want element history) into develop_tchap
+## merge it (don't squash, we want element history) into develop_tchap. TO BE DISCUSSED : a squash and merge is cleaner. History is still available in the PR.
 # name merge commit like this
 name : upgrade element 1.11.30
 
