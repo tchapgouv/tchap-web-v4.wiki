@@ -61,12 +61,12 @@ git checkout upgrade/element-web-v1.11.30 -b upgrade/element-web-v1.11.30_fix_co
 # resolve conflicts in package.json first and refresh yarn.lock
 ``package.json``
 
-# if needed you unlink the matrix-react-sdk and matrix-js-sdk
-yarn unlink matrix-react-sdk
-yarn unlink matrix-js-sdk
-yarn install
-
+# yarn.lock will be in conflict, you need to regenerate it.
+# To do this, you need to run yarn install, and have the new versions of yarn-linked-dependencies.
+# The easiest is to reinstall with the script :
+./scripts/tchap/install-yarn-linked-repositories.sh
 ## note : yarn install will fail because of postinstall scripts but the yarn.lock will be created
+
 ## Next we want to migrate tchap patches
 
 ## merge patches with dedicated script
