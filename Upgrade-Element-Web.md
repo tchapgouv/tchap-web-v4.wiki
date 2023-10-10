@@ -111,6 +111,8 @@ Two scopes must be tested in priority
 
 - [ ] créer un nouveau compte agent A
 - [ ] A. login avec un email
+- [ ] A. activer la sauvegarde automatique (il faut envoyer un premier message pour déclencher le dialog
+  - [ ] vérifier le vocabulaire utilisé : "Sauvegarde automatique des messages", "code de récupération" (pas de mention de la passphrase)
 - [ ] A. inviter avec un interne par email dans un salon, vérifier qu'il peut rejoindre le salon
 - [ ] A. rechercher par prenom,nom un autre interne (si possible d'une autre instance) et l'inviter dans ce meme salon, verifier qu'il peut rejoindre le salon
 - [ ] A. creer une room disponible pour les externe, inviter un externe E
@@ -119,7 +121,8 @@ Two scopes must be tested in priority
 - [ ] E. envoyer un fichier à travers l'anti-virus
 - [ ] E. vérifier que les externes n'ont pas accès à la création de salon et l'annuaire
 - [ ] A. exporter les participants de la room
-- [ ] A. faire la procédure "Oublié mon mot de passe"
+- [ ] A. logout, faire la procédure "Oublié mon mot de passe"
+  - [ ] le code de récupération doit être demandé, ensuite les messages sont bien déchiffrés
 - [ ] A. expirer le compte, vérifier que les clients affichent un truc cohérent, et qu'on peut réactiver le compte (si l'expiration est active)
 - [ ] A. envoyer un message au support (vérifier que les boutons sont tjs au bon endroit dans l'interface, et que le message est bien arrivé)
 - [ ] A. supprime son compte
