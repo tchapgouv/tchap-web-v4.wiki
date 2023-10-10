@@ -109,20 +109,24 @@ Two scopes must be tested in priority
 - core features of Tchap
 - testing new features, code impacted
 
-- [ ] créer un nouveau compte agent A
-- [ ] A. login avec un email
-- [ ] A. activer la sauvegarde automatique (il faut envoyer un premier message pour déclencher le dialog
-  - [ ] vérifier le vocabulaire utilisé : "Sauvegarde automatique des messages", "code de récupération" (pas de mention de la passphrase)
-- [ ] A. inviter avec un interne par email dans un salon, vérifier qu'il peut rejoindre le salon
-- [ ] A. rechercher par prenom,nom un autre interne (si possible d'une autre instance) et l'inviter dans ce meme salon, verifier qu'il peut rejoindre le salon
-- [ ] A. creer une room disponible pour les externe, inviter un externe E
-- [ ] E. créer un nouveau compte externe suite à l'invitation
-- [ ] E. login avec email
-- [ ] E. envoyer un fichier à travers l'anti-virus
-- [ ] E. vérifier que les externes n'ont pas accès à la création de salon et l'annuaire
-- [ ] A. exporter les participants de la room
-- [ ] A. logout, faire la procédure "Oublié mon mot de passe"
-  - [ ] le code de récupération doit être demandé, ensuite les messages sont bien déchiffrés
-- [ ] A. expirer le compte, vérifier que les clients affichent un truc cohérent, et qu'on peut réactiver le compte (si l'expiration est active)
-- [ ] A. envoyer un message au support (vérifier que les boutons sont tjs au bon endroit dans l'interface, et que le message est bien arrivé)
-- [ ] A. supprime son compte
+- [x] créer un nouveau compte agent A
+- [x] A. login avec un email
+- [x] A. activer la sauvegarde automatique (il faut envoyer un premier message pour déclencher le dialog
+  - [x] vérifier le vocabulaire utilisé : "Sauvegarde automatique des messages", "code de récupération" (pas de mention de la passphrase)
+- [x] A. inviter un interne dans un salon, vérifier qu'il peut rejoindre le salon
+  - [x] inviter en cherchant par nom, prenom
+  - [x] inviter par email 
+- [x] A. essayer d'inviter un externe dans un salon sans externe, ca doit être impossible
+- [x] A. creer une room disponible pour les externe, inviter un externe E
+- [x] E. créer un nouveau compte externe suite à l'invitation
+- [x] E. login avec email. Rejoindre le salon dans lequel on est invité.
+- [x] E. envoyer un fichier à travers l'anti-virus
+- [x] E. vérifier que les externes n'ont pas accès à :
+  - [x] la création de salon
+  - [x] la liste des forum
+  - [x] l'annuaire (chercher qqn ne donne aucun résultat)
+- [x] A. exporter les participants de la room
+- [x] A. logout, faire la procédure "Oublié mon mot de passe"
+  - [x] le code de récupération doit être demandé, ensuite les messages sont bien déchiffrés
+- [x] A. expirer le compte, vérifier que les clients affichent un truc cohérent, et qu'on peut réactiver le compte (si l'expiration est active)~
+- [x] A. supprime son compte
