@@ -24,17 +24,6 @@ yarn install
 git add . && git commit -m "Bump to 4.3.3"
 git push --set-upstream origin bump-to-4.3.3
 ```
-4. Open a PR and have it validated, verify with the Review App that the application builds and run correctly
-
-5. Verify that feature flags are correctly configured for your needs in config.json.
-In particular related to "tchap-features"
-
-6. Create a new tag from `develop_tchap` and push it to the repo (add the prefix `tchap-`)
-```
-git tag tchap-4.3.3
-git push origin tchap-4.3.3
-```
-
 7. Optionnaly add a welcome message to for users (user notice)
 see : https://github.com/vector-im/element-web/blob/develop/docs/config.md#customisation--branding
 You need to edit these entries in the config.json:
@@ -46,8 +35,22 @@ You need to edit these entries in the config.json:
 
     }
 ```
+You can for example announce important new features.
 
-DO NOT CREATE RELEASE BY HAND. The CI should create the release : https://github.com/tchapgouv/tchap-web-v4/releases with all assets.
+5. Verify that feature flags are correctly configured for your needs in config.json.
+In particular related to "tchap-features"
+
+4. Open a PR, verify with the Review App that the application builds and run correctly, and tests pass.
+
+5. Merge the PR after review.
+
+6. Create a new tag from `develop_tchap` and push it to the repo (add the prefix `tchap-`)
+```
+git tag tchap-4.3.3
+git push origin tchap-4.3.3
+```
+
+DO NOT CREATE RELEASE BY HAND. The CI should create the release, triggered by the tag you pushed : https://github.com/tchapgouv/tchap-web-v4/releases
 
 7. For the next steps, go see the [wiki](https://github.com/tchapgouv/tchap-infra/wiki/Deploy-tchap-web-on-webserver) in the infra repo.
 
