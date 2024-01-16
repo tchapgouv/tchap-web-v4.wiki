@@ -46,6 +46,8 @@ In particular related to "tchap-features"
 
 6. Create a new tag from `develop_tchap` and push it to the repo (add the prefix `tchap-`)
 ```
+git checkout develop_tchap
+git pull
 git tag tchap-4.3.3
 git push origin tchap-4.3.3
 ```
