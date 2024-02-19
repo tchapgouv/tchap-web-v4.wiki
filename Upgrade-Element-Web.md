@@ -130,3 +130,20 @@ Two scopes must be tested in priority
   - [x] le code de récupération doit être demandé, ensuite les messages sont bien déchiffrés
 - [x] A. expirer le compte, vérifier que les clients affichent un truc cohérent, et qu'on peut réactiver le compte (si l'expiration est active)~
 - [x] A. supprime son compte
+
+En remplacement des cypress tests s'ils ne marchent pas : 
+ - dans le message composer, on ne peut pas partager sa position
+ - dans les settings, on ne voit pas "Expérimental/Labs"
+ - in a public room
+   - green icon in sidebar, header, room info
+   - you cannot enable encryption
+   - you cannot invite externs
+ - in a private room
+   - red icon in sidebar, header, room info
+   - you cannot disable encryption
+   - you can switch to allow-externs
+ - in a private room with externs
+   - orange icon in sidebar, header, room info
+   - you cannot disable encryption
+   - you cannot disallow externs
+   - room header displays "ouvert aux externes"
