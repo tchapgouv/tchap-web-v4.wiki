@@ -41,7 +41,8 @@ You can for example announce important new features.
 5. Verify that feature flags are correctly configured for your needs in config.json.
 In particular related to "tchap-features"
 
-4. Open a PR, verify with the Review App that the application builds and run correctly, and tests pass.
+4. Open a PR, verify with the Review App that the application builds and run correctly, and tests pass. Run the  
+[manual test checklist](https://www.notion.so/mercurial-timer-ec4/fe3af7d3ca2d4a6fbab9d65bd0f1c190?v=5a6aa6f3d9a046ea98af66fa51894893) (unless you think the release is too small to be worth it...)
 
 5. Merge the PR after review.
 
