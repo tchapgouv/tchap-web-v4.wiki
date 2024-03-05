@@ -15,8 +15,9 @@ where :
 npm version 4.3.3 --no-commit-hooks --no-git-tag-version
 ```
 
-3. Generate the yarn.lock
+3. Regenerate the yarn.lock
 ```
+rm yarn.lock
 yarn install
 ``` 
 3. Commit your changes with the message "Bump to 4.3.3"
