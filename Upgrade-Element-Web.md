@@ -69,12 +69,14 @@ For more information visit [patches/README.md](https://github.com/tchapgouv/tcha
 
 ## Once all patches files haven been migrated, apply the patches and run the app :
 yarn patches-reapply
+yarn start 
+
+## Run and fix the tests
 yarn test
 yarn cypress run 
 
-## push the branch 
-## Create a PR to merge upgrade/element-web-v1.11.30_fix_conflicts into the upgrade branch upgrade/element-web-v1.11.30
-## When you PR is approved, you can squash your commits and name it like this : 
+## Open a PR for your branch upgrade/element-web-v1.11.30
+## (optional) When you PR is approved, you can squash your commits and name it like this : 
 name : upgrade element 1.11.30 fix conflicts and upgrade patches
 
 ##update element version in package.json
