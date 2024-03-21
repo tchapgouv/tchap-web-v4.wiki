@@ -83,7 +83,7 @@ yarn start
 yarn test
 yarn cypress run 
 
-## Manually testing the new upgrade
+## Manually testing the new upgrade (todo : where is the checklist in notion ? I think we have multiple checklists)
 
 Two scopes must be tested in priority
 - core features of Tchap
