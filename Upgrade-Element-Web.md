@@ -58,15 +58,16 @@ git commit
 
 ## Next we want to migrate tchap patches
 
-## merge patches with dedicated script
+## Try to upgrade patches with merge-patches.sh. 
+# For patches which don't conflict, it will recreate the patch. For those with conflict, it will write in patches_temp/ (see script file for docs on how to use)
 bash ./scripts/tchap/merge-patches.sh merge
 
-## fix patches with dedicated script
+## Fix conflicted patches in /patches_temp (see script file for docs on how to use), then run : 
 bash ./scripts/tchap/merge-patches.sh continue
 
 For more information visit [patches/README.md](https://github.com/tchapgouv/tchap-web-v4/blob/develop_tchap/patches/README.md)
 
-## Once all patches haven been migrated, reactivate patch-apply and build the app, run the test
+## Once all patches files haven been migrated, apply the patches and run the app :
 yarn patches-reapply
 yarn test
 yarn cypress run 
