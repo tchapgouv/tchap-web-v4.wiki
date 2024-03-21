@@ -45,27 +45,16 @@ git checkout origin/develop_tchap -b upgrade/element-web-v1.11.30
 ## Merge the last element-web release in Tchap-web
 git merge v1.11.30
 
---
-## If you have conflicts, fix them in a separate branch
-CONFLICT (content): ....
-
-
-## Add all files to merge commit with their conflicts and create a PR with the conflicts
-git add .
-git merge --continue
-git push origin HEAD
-
-## create a separate PR to solve conflicts 
-git checkout upgrade/element-web-v1.11.30 -b upgrade/element-web-v1.11.30_fix_conflicts
-
-# resolve conflicts in package.json first and refresh yarn.lock
-``package.json``
+# Resolve the conflicts. 
 
 # yarn.lock will be in conflict, you need to regenerate it.
 # To do this, you need to run yarn install, and have the new versions of yarn-linked-dependencies.
 # The easiest is to reinstall with the script :
 ./scripts/tchap/install-yarn-linked-repositories.sh
 ## note : yarn install will fail because of postinstall scripts but the yarn.lock will be created
+
+# Commit the merge.
+git commit
 
 ## Next we want to migrate tchap patches
 
