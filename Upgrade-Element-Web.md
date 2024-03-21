@@ -46,6 +46,11 @@ git checkout origin/develop_tchap -b upgrade/element-web-v1.11.30
 git merge v1.11.30
 
 # Resolve the conflicts. 
+# You will need to update element version in package.json :
+..
+"version-element-web": "1.11.30"
+..
+
 
 # yarn.lock will be in conflict, you need to regenerate it.
 # To do this, you need to run yarn install, and have the new versions of yarn-linked-dependencies.
@@ -75,25 +80,11 @@ yarn start
 yarn test
 yarn cypress run 
 
-## Open a PR for your branch upgrade/element-web-v1.11.30
-## (optional) When you PR is approved, you can squash your commits and name it like this : 
-name : upgrade element 1.11.30 fix conflicts and upgrade patches
-
-##update element version in package.json
-..
-"version-element-web": "1.11.30"
-..
-
-## create a PR for the branch upgrade/element-web-v1.11.30
-## check that the package version is correct
+## Create a PR for the branch upgrade/element-web-v1.11.30
 ## have it reviewed
 ## merge it (don't squash, we want element history) into develop_tchap. TO BE DISCUSSED : a squash and merge is cleaner. History is still available in the PR.
 # name merge commit like this
 name : upgrade element 1.11.30
-
-# When PR was merged you should add a tag on the commit to checkout easily this merge in the future if necessary.
-git tag tchap-4.3.2_1.11.30
-```
 
 ## Manually testing the new upgrade
 
