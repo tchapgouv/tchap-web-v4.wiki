@@ -76,15 +76,12 @@ For more information visit [patches/README.md](https://github.com/tchapgouv/tcha
 yarn patches-reapply
 yarn start 
 
+
+## Create a PR for the branch upgrade/element-web-v1.11.30
+
 ## Run and fix the tests
 yarn test
 yarn cypress run 
-
-## Create a PR for the branch upgrade/element-web-v1.11.30
-## have it reviewed
-## merge it (don't squash, we want element history) into develop_tchap. TO BE DISCUSSED : a squash and merge is cleaner. History is still available in the PR.
-# name merge commit like this
-name : upgrade element 1.11.30
 
 ## Manually testing the new upgrade
 
@@ -130,3 +127,7 @@ En remplacement des cypress tests s'ils ne marchent pas :
    - you cannot disable encryption
    - you cannot disallow externs
    - room header displays "ouvert aux externes"
+
+## Merge the PR after review (don't squash, we want element history) into develop_tchap. TO BE DISCUSSED : a squash and merge is cleaner. History is still available in the PR.
+# name merge commit like this
+name : upgrade element 1.11.30
