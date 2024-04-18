@@ -77,8 +77,7 @@ git merge v1.11.30
 
 # Commit the merge.
 git commit
-
-## Next we want to migrate tchap patches
+```
 
 ## Try to upgrade patches with merge-patches.sh. 
 # For patches which don't conflict, it will recreate the patch. For those with conflict, it will write in patches_temp/ (see script file for docs on how to use)
