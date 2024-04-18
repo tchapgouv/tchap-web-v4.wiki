@@ -27,8 +27,25 @@ Before going to the upgrade operation, it is important to inspect the release no
 💡 Element Developers might also have good inputs on the matter.
 </aside>
 
+## code upgrade with subtrees and patches
 
-## code upgrade
+Before taking actions in the react-sdk fork you will need to make sure all the latest changes from tchap-web subtree are pushed
+  
+### Matrix-react-sdk fork
+- Check the version of matrix-react-sdk vA.B.C against the version of element you want to upgrade
+- If not done yet clone matrix-react-sdk-tchap
+- Checkout to the branch vA.B.C
+- From this branch, merge with the branch `develop_tchap`
+- Fix all the conflicts and push the changes
+- Merge inside `develop_tchap`
+
+### In tchap-web
+- After you have merged, you can follow the legacy code upgrade below, which are the same processes.
+- Once merged with the new element version, you can pull the changes from the subtree
+- And finally apply the merge patche for matrix-js-sdk only
+
+
+## code upgrade - Legacy
 
 The procedure below describes a merge of element web 1.11.30
 
