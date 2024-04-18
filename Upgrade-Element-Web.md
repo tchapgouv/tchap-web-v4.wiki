@@ -79,7 +79,8 @@ git merge v1.11.30
 git commit
 ```
 
-## Try to upgrade patches with merge-patches.sh. 
+### Try to upgrade patches with merge-patches.sh. 
+```
 # For patches which don't conflict, it will recreate the patch. For those with conflict, it will write in patches_temp/ (see script file for docs on how to use)
 bash ./scripts/tchap/merge-patches.sh merge
 
@@ -98,6 +99,9 @@ yarn start
 ## Run and fix the tests
 yarn test
 yarn cypress run 
+```
+
+---
 
 ## Manually testing the new upgrade (todo : where is the checklist in notion ? I think we have multiple checklists)
 
