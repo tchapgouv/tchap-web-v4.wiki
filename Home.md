@@ -1,5 +1,4 @@
 # Tchap specifics
-<img width="460" alt="image" src="https://github.com/tchapgouv/tchap-web-v4/assets/3725676/3e2d8879-6107-4974-8c14-726eddc52504">
 
 ## Release Process
 If we want a new release , let's take the new release of : 4.3.3
