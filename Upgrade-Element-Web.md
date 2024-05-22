@@ -29,8 +29,11 @@ Before going to the upgrade operation, it is important to inspect the release no
 
 ## code upgrade with subtrees and patches
 
-Before taking actions in the react-sdk fork you will need to make sure all the latest changes from tchap-web subtree are pushed
-  
+Before taking actions in the react-sdk fork you will need to make sure all the latest changes from tchap-web subtree are pushed using the command (this will take some times to complete) : 
+```
+git subtree push --prefix linked-dependencies/matrix-react-sdk org-35118060@github.com:tchapgouv/matrix-react-sdk-tchap.git develop_tchap
+```
+
 ### Matrix-react-sdk fork
 - Check the version of matrix-react-sdk vA.B.C against the version of element you want to upgrade
 - If not done yet clone matrix-react-sdk-tchap
@@ -40,10 +43,15 @@ Before taking actions in the react-sdk fork you will need to make sure all the l
 - Merge inside `develop_tchap`
 
 ### In tchap-web
-- After you have merged, you can follow the legacy code upgrade below, which are the same processes.
-- Once merged with the new element version, you can pull the changes from the subtree
-- And finally apply the merge patche for matrix-js-sdk only
+- After you have merged the react-sdk fork, you can follow the legacy code upgrade below for tchap-web, which are the same processes.
 
+- Once merged with the new element version, you can pull the changes from the subtree. This will create a squash and new merge commit. The squash represent all the new changes in the forked sdk.
+
+- In the project, we still have a part where we use patches. They are used to keep matrix-js-sdk up to date. So you still need to go through the merge patches process for matrix-js-sdk only (see below)
+
+- Once done be sure to check that we are using the correct version for each packages 
+
+---
 
 ## code upgrade - Legacy
 
