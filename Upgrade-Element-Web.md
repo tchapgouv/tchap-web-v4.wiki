@@ -45,7 +45,7 @@ git subtree push --prefix linked-dependencies/matrix-react-sdk org-35118060@gith
 ### In tchap-web
 - After you have merged the react-sdk fork, you can follow the legacy code upgrade below for tchap-web, which are the same processes.
 
-- Once merged with the new element version, you can pull the changes from the subtree. This will create a squash and new merge commit. The squash represent all the new changes in the forked sdk.
+- Once merged with the new element version, you can pull the changes from the subtree. This will create a squash and new merge commit. The squash represent all the new changes in the forked sdk. `git subtree pull --prefix linked-dependencies/matrix-react-sdk https://github.com/tchapgouv/matrix-react-sdk-tchap develop_tchap --squash`
 
 - In the project, we still have a part where we use patches. They are used to keep matrix-js-sdk up to date. So you still need to go through the merge patches process for matrix-js-sdk only (see below)
 
