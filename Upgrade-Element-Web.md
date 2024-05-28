@@ -42,7 +42,7 @@ git subtree push --prefix linked-dependencies/matrix-react-sdk org-35118060@gith
 - Fix all the conflicts and push the changes
 - Merge inside `develop_tchap`
 
-```
+```sh
 git fetch upstream v3.100.0-rc.0 --tags
 
 gco -b upgrade-v3.100.0-rc.0
