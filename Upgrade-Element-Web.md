@@ -42,6 +42,37 @@ git subtree push --prefix linked-dependencies/matrix-react-sdk org-35118060@gith
 - Fix all the conflicts and push the changes
 - Merge inside `develop_tchap`
 
+```
+git fetch upstream v3.100.0-rc.0 --tags
+
+gco -b upgrade-v3.100.0-rc.0
+
+git merge v3.100.0-rc.0
+
+# FIX conflict and and stash the changes
+
+git add .
+
+git stash -u
+
+# This will keep your conflict resolution in separate commits in case there are errors
+# The redo the merge without fixing the conflict and directly commiting them
+
+git merge v3.100.0-rc.0
+
+git add .
+
+git merge --continue
+
+# Finally unstash your fix 
+
+git checkout stash -- .
+
+git add .
+
+git commit -m "fix merge conflict"
+```
+
 ### In tchap-web
 - After you have merged the react-sdk fork, you can follow the legacy code upgrade below for tchap-web, which are the same processes.
 
