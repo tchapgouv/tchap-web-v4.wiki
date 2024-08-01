@@ -114,7 +114,7 @@ git merge v1.11.30
 # yarn.lock will be in conflict, you need to regenerate it.
 # To do this, you need to run yarn install, and have the new versions of yarn-linked-dependencies.
 # The easiest is to reinstall with the script :
-./scripts/tchap/install-yarn-linked-repositories.sh
+yarn install
 ## note : yarn install will fail because of postinstall scripts but the yarn.lock will be created
 
 # Commit the merge.
