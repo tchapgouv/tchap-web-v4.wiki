@@ -66,7 +66,7 @@ git merge --continue
 
 # Finally unstash your fix 
 
-git checkout stash -- .
+git checkout stash -- . # This is preferred over git stash pop or apply which will try to merge the changes and create more conflicts
 
 git add .
 
