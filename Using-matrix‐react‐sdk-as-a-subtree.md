@@ -22,4 +22,19 @@ The advantages of this method is that it is very simple and easy to do. However,
 If you want to avoid that, you can try the other method below.
 
 ## Using subtree split and a new branch
+- In order to avoid this long waiting time, we can use the split command : 
+```
+git subtree split --prefix linked-dependencies/matrix-react-sdk --branch=matrix-react-sdk_subtree
+```
+It will create a local branch `matrix-react-sdk_subtree` in which he will create a history only containing commit changes in the subtree. The first time will also takes time, but after it will be fast. 
+
+- Once its done, you can push this branch to the remote fork
+```
+git push subree matrix-react-sdk_subtree
+```
+
+- And finally, you need to merge this new branch in matrix-react-sdk-tchap into develop_tchap in order to get the latest changed.
+
+- using this process add a step with a new branch
+
 
