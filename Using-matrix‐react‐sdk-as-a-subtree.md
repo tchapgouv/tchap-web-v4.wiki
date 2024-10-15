@@ -24,9 +24,15 @@ If you want to avoid that, you can try the other method below.
 ## Using subtree split and a new branch
 - In order to avoid this long waiting time, we can use the split command : 
 ```
-git subtree split --prefix linked-dependencies/matrix-react-sdk --branch=matrix-react-sdk_subtree
+# The first time you run the split command you need to run this : 
+git subtree split --prefix linked-dependencies/matrix-react-sdk --branch=matrix-react-sdk_subtree --rejoin
+
+# If it is not the first time, it means you can start from previous last commit of the subtree history
+git log --oneline matrix-react-sdk_subtree # -> get the list last commit hash of the subtree branch history
+git subtree split --prefix linked-dependencies/matrix-react-sdk --branch=matrix-react-sdk_subtree --onto=<LAST_COMMT_HASH> --rejoin
+
 ```
-It will create a local branch `matrix-react-sdk_subtree` in which he will create a history only containing commit changes in the subtree. The first time will also takes time, but after it will be fast. 
+It will create/update a local branch `matrix-react-sdk_subtree` in which he will create a history only containing commit changes in the subtree. The first time will also takes time, but after it will be fast. The --rejoin property tells git to reuse the previous split history so that he won't have to run against the entire history again, but wonly add the new commits.
 
 - Once its done, you can push this branch to the remote fork
 ```
