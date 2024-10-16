@@ -44,3 +44,12 @@ git push subree matrix-react-sdk_subtree
 - using this process add a step with a new branch
 
 
+### Troubleshoot
+It can happen that the split command create a split commit into the current branch. Which is not normal and this commit is useless. The split command should only apply changes to the mention branch (with the option --branch).
+You can simply remove it using : 
+```
+git reset --hard HEAD~1
+```
+
+
+
