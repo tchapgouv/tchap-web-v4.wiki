@@ -31,6 +31,7 @@ git subtree split --prefix linked-dependencies/matrix-react-sdk --branch=matrix-
 git log --oneline matrix-react-sdk_subtree # -> get the list last commit hash of the subtree branch history
 git subtree split --prefix linked-dependencies/matrix-react-sdk --branch=matrix-react-sdk_subtree --onto=<LAST_COMMT_HASH> --rejoin
 
+# It can happen that it will create a subtree commit in the branch, which is useless, so you can reset to the origin/develop_branch to remove it 
 ```
 It will create/update a local branch `matrix-react-sdk_subtree` in which he will create a history only containing commit changes in the subtree. The first time will also takes time, but after it will be fast. The --rejoin property tells git to reuse the previous split history so that he won't have to run against the entire history again, but wonly add the new commits.
 
