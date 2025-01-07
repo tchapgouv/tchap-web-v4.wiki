@@ -62,6 +62,6 @@ Check that the changelog looks good, you can add a little summary message at the
 
 9. The product version tracker should be auto-updated (it links to the right file), if not fix it : https://www.notion.so/mercurial-timer-ec4/Suivi-des-versions-74129464bc194d398ebe0d5bdbd92dfb?pvs=4
 
-## Create patch (only matrix-js-sdk, matrix-react-sdk is using subtrees)
+## Create patch
 
 See this [readme](https://github.com/tchapgouv/tchap-web-v4/blob/develop_tchap/patches/README.md)
