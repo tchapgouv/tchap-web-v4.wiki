@@ -5,7 +5,6 @@
 When merging Element-web, at least three components are updated : 
 
 - element-web : https://github.com/vector-im/element-web/releases
-- matrix-react-sdk : https://github.com/matrix-org/matrix-react-sdk/releases
 - matrix-js-sdk : https://github.com/matrix-org/matrix-js-sdk/releases
 
 Before going to the upgrade operation, it is important to inspect the release notes of those components in order to list which impacts can be expected : 
@@ -27,27 +26,22 @@ Before going to the upgrade operation, it is important to inspect the release no
 💡 Element Developers might also have good inputs on the matter.
 </aside>
 
-## code upgrade with subtrees and patches
+### In tchap-web
 
-Before taking actions in the react-sdk fork you will need to make sure all the latest changes from tchap-web subtree are pushed using the command (this will take some times to complete) : 
-```
-git subtree push --prefix linked-dependencies/matrix-react-sdk org-35118060@github.com:tchapgouv/matrix-react-sdk-tchap.git develop_tchap
-```
+The procedure below describes a merge of element web 1.11.30
 
-### Matrix-react-sdk fork
-- Check the version of matrix-react-sdk vA.B.C against the version of element you want to upgrade
-- If not done yet clone matrix-react-sdk-tchap
-- Checkout to the branch vA.B.C
-- From this branch, merge with the branch `develop_tchap`
-- Fix all the conflicts and push the changes
-- Merge inside `develop_tchap`
+```yaml
+## Add element remote repository if you don’t have it
+git remote add element https://github.com/vector-im/element-web.git --no-tags
 
-```sh
-git fetch upstream v3.100.0-rc.0 --tags
+## Fetch specific tag from element repository
+git fetch element tag v1.11.30
 
-gco -b upgrade-v3.100.0-rc.0
+## Create a new branch from tchap_develop 
+git checkout origin/develop_tchap -b upgrade/element-web-v1.11.30
 
-git merge v3.100.0-rc.0
+## Merge the last element-web release in Tchap-web
+git merge v1.11.30
 
 # FIX conflict and and stash the changes
 
@@ -71,45 +65,11 @@ git checkout stash -- . # This is preferred over git stash pop or apply which wi
 git add .
 
 git commit -m "fix merge conflict"
-```
 
-### In tchap-web
-- After you have merged the react-sdk fork, you can follow the legacy code upgrade below for tchap-web, which are the same processes.
-
-- Once merged with the new element version, you can pull the changes from the subtree. This will create a squash and new merge commit. The squash represent all the new changes in the forked sdk. 
-```
-git subtree pull --prefix linked-dependencies/matrix-react-sdk https://github.com/tchapgouv/matrix-react-sdk-tchap develop_tchap --squash
-```
-
-- In the project, we still have a part where we use patches. They are used to keep matrix-js-sdk up to date. So you still need to go through the merge patches process for matrix-js-sdk only (see below)
-
-- Once done be sure to check that we are using the correct version for each packages 
-
----
-
-## code upgrade - Legacy
-
-The procedure below describes a merge of element web 1.11.30
-
-```yaml
-## Add element remote repository if you don’t have it
-git remote add element https://github.com/vector-im/element-web.git --no-tags
-
-## Fetch specific tag from element repository
-git fetch element tag v1.11.30
-
-## Create a new branch from tchap_develop 
-git checkout origin/develop_tchap -b upgrade/element-web-v1.11.30
-
-## Merge the last element-web release in Tchap-web
-git merge v1.11.30
-
-# Resolve the conflicts. 
 # You will need to update element version in package.json :
 ..
 "version-element-web": "1.11.30"
 ..
-
 
 # yarn.lock will be in conflict, you need to regenerate it.
 # To do this, you need to run yarn install, and have the new versions of yarn-linked-dependencies.
