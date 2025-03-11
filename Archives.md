@@ -1,0 +1,1 @@
+## Archives wiki that are not used anymore in tchap
