@@ -2,7 +2,7 @@
 
 1. Create at the root of the repo a config.json file in which you add the content of config.dev.json.
 
-2. yarn start (a postinstall script will be launch and install matrix-react-sdk subtree dependencies)
+2. yarn start (a postinstall script will be launch)
 
 ## I18n
 
