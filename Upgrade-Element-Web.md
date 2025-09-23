@@ -80,6 +80,12 @@ yarn install
 # Commit the merge.
 git commit
 ```
+### Update compound design tokens and compound web
+- Needs to use the corresponding version of compound web and compound-design-token for the upgraded element-web version
+- Check the version of compound-web-tchap. Update the project to match the version found in element-web for compound-web
+- Check the version of compound-design-token. Update the project if needed to match the version found in element-web
+- Update those versions in tchap-web package.json file
+
 
 ### Try to upgrade patches with merge-patches.sh. 
 ```
