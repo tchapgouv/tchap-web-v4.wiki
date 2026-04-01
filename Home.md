@@ -1,7 +1,7 @@
 # Tchap specifics
 
 ## Les forks 
-Les différents fork a maintenir en même temps que element-web : 
+Different fork to maintain added to the element-web repo
 - Element call https://github.com/tchapgouv/element-call . We use the embedded version which fail to be patched the regular way (with patch-package). So we use our own build of the fork hosted on npm `element-call-embdeed-tchap`
 - Compound-web https://github.com/tchapgouv/compound-web . Direct link to our github fork fail. So we use our own npm package compound-web-tchap
 - Compound-design-token https://github.com/tchapgouv/compound-design-tokens . We directly use the github link in the project for this fork
