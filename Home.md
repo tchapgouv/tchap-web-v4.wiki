@@ -18,13 +18,10 @@ export TCHAP_VERSION=4.21.0
 git checkout -b bump-to-$TCHAP_VERSION develop_tchap
 
 # 2. update package.json
-npm version $TCHAP_VERSION --no-commit-hooks --no-git-tag-version
+pnpm version $TCHAP_VERSION --no-commit-hooks --no-git-tag-version
 
-# 3. Regenerate the pnpm.lock
 
-# todo
-
-# 3. Commit your changes with the message "Bump to 4.3.3"
+# 3. Commit your changes with the message "Bump to 4.21.0"
 
 git add . && git commit -m "Bump to $TCHAP_VERSION"
 git push --set-upstream origin bump-to-$TCHAP_VERSION
@@ -47,7 +44,7 @@ You can for example announce important new features.
 5. Verify that feature flags are correctly configured for your needs in config.json.
 In particular related to "tchap-features"
 
-4. Open a PR, verify with the Review App that the application builds and run correctly, and tests pass. Run the  
+4. [Open a PR](https://github.com/tchapgouv/tchap-web-v4/pulls), verify with the Review App that the application builds and run correctly, and tests pass. Run the  
 [manual test checklist](https://www.notion.so/mercurial-timer-ec4/fe3af7d3ca2d4a6fbab9d65bd0f1c190?v=5a6aa6f3d9a046ea98af66fa51894893) (unless you think the release is too small to be worth it...)
 
 5. Merge the PR after review.
