@@ -8,30 +8,29 @@ Different fork to maintain added to the element-web repo
 
 
 ## Release Process
-If we want a new release , let's take the new release of : 4.3.3
-where : 
-- 4.3.3 is the version for tchap-web-v4
+If we want a new release , let's take the new release of : 4.21.0
 
-1.  Create a branch named "bump-to-4.3.3"
-
-```git checkout -b bump-to-4.3.3 develop_tchap ```
-
-2. update package.json
-
-```
-npm version 4.3.3 --no-commit-hooks --no-git-tag-version
-```
-
-3. Regenerate the yarn.lock
-```
-rm yarn.lock
-yarn install
 ``` 
-3. Commit your changes with the message "Bump to 4.3.3"
+export TCHAP_VERSION=4.21.0
+
+# 1. Create a branch named "bump-to-4.21.0"
+
+git checkout -b bump-to-$TCHAP_VERSION develop_tchap
+
+# 2. update package.json
+npm version $TCHAP_VERSION --no-commit-hooks --no-git-tag-version
+
+# 3. Regenerate the pnpm.lock
+
+# todo
+
+# 3. Commit your changes with the message "Bump to 4.3.3"
+
+git add . && git commit -m "Bump to $TCHAP_VERSION"
+git push --set-upstream origin bump-to-$TCHAP_VERSION
+
 ```
-git add . && git commit -m "Bump to 4.3.3"
-git push --set-upstream origin bump-to-4.3.3
-```
+
 7. Optionnaly add a welcome message to for users (user notice)
 see : https://github.com/vector-im/element-web/blob/develop/docs/config.md#customisation--branding
 You need to edit these entries in the config.json:
@@ -57,8 +56,8 @@ In particular related to "tchap-features"
 ```
 git checkout develop_tchap
 git pull
-git tag tchap-4.3.3
-git push origin tchap-4.3.3
+git tag tchap-$TCHAP_VERSION
+git push origin tchap-$TCHAP_VERSION
 ```
 
 7. DO NOT CREATE RELEASE BY HAND. The CI should create the release, triggered by the tag you pushed : https://github.com/tchapgouv/tchap-web-v4/releases
