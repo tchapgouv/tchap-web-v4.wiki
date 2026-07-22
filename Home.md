@@ -18,6 +18,7 @@ export TCHAP_VERSION=4.21.0
 git checkout -b bump-to-$TCHAP_VERSION develop_tchap
 
 # 2. update package.json
+cd apps/web
 pnpm version $TCHAP_VERSION --no-commit-hooks --no-git-tag-version
 
 
